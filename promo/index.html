@@ -75,8 +75,8 @@ footer{margin-top:48px;text-align:center;color:#8f84b5;font-size:14px}
   <div class="player"><video id="vid" controls playsinline preload="metadata" poster="poster-vertical.jpg" src="bruce-barker-band-dec12-vertical.mp4"></video></div>
 
   <div class="row">
-    <a class="btn alt" id="fb" href="#" target="_blank" rel="noopener">Share link on Facebook</a>
-    <a class="btn alt" id="sms" href="#">Text this page</a>
+    <a class="btn alt" id="fb" href="#" target="_blank" rel="noopener" data-goatcounter-click="promo-facebook-link">Share link on Facebook</a>
+    <a class="btn alt" id="sms" href="#" data-goatcounter-click="promo-text-link">Text this page</a>
   </div>
 
   <h2><small>Easiest way</small>Post it in 3 steps</h2>
@@ -150,7 +150,7 @@ function setup(btnId,barId,noteId){
   const b=document.getElementById(btnId),bar=document.getElementById(barId),fill=bar.querySelector('i'),note=document.getElementById(noteId);
   const label=b.textContent;
   const canFiles=!!(navigator.canShare&&navigator.share&&window.File&&navigator.canShare({files:[new File([''],'t.mp4',{type:'video/mp4'})]}));
-  function download(){const a=document.createElement('a');a.href=b.dataset.file;a.download=b.dataset.name;document.body.appendChild(a);a.click();a.remove();note.textContent='Downloading. Check your Downloads folder.';}
+  function download(){try{window.goatcounter&&goatcounter.count({path:'promo-downloaded-'+btnId,title:'Promo video downloaded',event:true})}catch(_){};const a=document.createElement('a');a.href=b.dataset.file;a.download=b.dataset.name;document.body.appendChild(a);a.click();a.remove();note.textContent='Downloading. Check your Downloads folder.';}
   async function load(){
     b.disabled=true;bar.style.display='block';note.textContent='Getting the video ready…';
     const r=await fetch(b.dataset.file);const total=+r.headers.get('content-length')||0;
@@ -162,7 +162,7 @@ function setup(btnId,barId,noteId){
   b.addEventListener('click',async()=>{
     if(!canFiles){download();return;}
     if(!cache[btnId]){try{await load();}catch(e){b.disabled=false;b.textContent=label;bar.style.display='none';note.textContent="That didn't work. Check your signal and tap again.";}return;}
-    try{await navigator.share({files:[cache[btnId]],title:'Bruce Barker Band · Dec 12'});note.textContent='Done! Tap again any time to share somewhere else.';}
+    try{await navigator.share({files:[cache[btnId]],title:'Bruce Barker Band · Dec 12'});try{window.goatcounter&&goatcounter.count({path:'promo-shared-'+btnId,title:'Promo video shared',event:true})}catch(_){};note.textContent='Done! Tap again any time to share somewhere else.';}
     catch(e){if(e&&e.name==='AbortError'){note.textContent='No problem. Tap again whenever you are ready.';}else{download();}}
   });
 }
@@ -173,5 +173,6 @@ document.querySelectorAll('.copy').forEach(btn=>btn.addEventListener('click',asy
   const o=btn.textContent;btn.textContent='Copied! ✓';setTimeout(()=>btn.textContent=o,2000);
 }));
 </script>
+<script data-goatcounter="https://brucebarkerband.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

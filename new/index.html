@@ -629,7 +629,7 @@ var SHEET_CSV = {shows:'https://docs.google.com/spreadsheets/d/1IrCRKeb9B1i81758
     if(/^\d{5}$/.test(s)){var b=new Date(1899,11,30);b.setDate(b.getDate()+(+s));return b}return null}
   function tixBtn(s,big){
     return okUrl(s.ticket_url)
-      ? '<a class="btn gold" href="'+esc(s.ticket_url.trim())+'" target="_blank" rel="noopener">Get tickets</a>'
+      ? '<a class="btn gold" href="'+esc(s.ticket_url.trim())+'" target="_blank" rel="noopener" data-goatcounter-click="ticket-click" data-goatcounter-title="'+esc((s.venue||'')+' '+(s.date||''))+'">Get tickets</a>'
       : '<button class="btn" type="button" disabled aria-label="Ticket link coming soon">Tickets '+confirmTag('ticket link')+'</button>';
   }
   function renderShows(list){
@@ -722,6 +722,7 @@ var SHEET_CSV = {shows:'https://docs.google.com/spreadsheets/d/1IrCRKeb9B1i81758
   mp.onclick=rock;mp.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();rock()}};
 
   // ---- booking form: sends to GoHighLevel workflow "Website Booking Inquiry" (sub-account Bruce Barker Band) ----
+  window.bbbTrack=function(n){try{window.goatcounter&&goatcounter.count({path:n,title:n,event:true})}catch(_){}};
   var BOOKING_HOOK='https://services.leadconnectorhq.com/hooks/HyQWrXS2neXpAI08m5xk/webhook-trigger/cGaGYH7SlFV4TNcnfvWR';
   (function(){
     var f=document.getElementById('bookform'); if(!f) return;
@@ -750,5 +751,6 @@ var SHEET_CSV = {shows:'https://docs.google.com/spreadsheets/d/1IrCRKeb9B1i81758
   watch();
 })();
 </script>
+<script data-goatcounter="https://brucebarkerband.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
