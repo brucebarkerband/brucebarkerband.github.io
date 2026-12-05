@@ -1,0 +1,576 @@
+[
+ {
+  "title": "Livin' on a Prayer",
+  "artist": "Bon Jovi",
+  "decade": "80s",
+  "year": 1986,
+  "tag": "On video"
+ },
+ {
+  "title": "Don't Stop Believin'",
+  "artist": "Journey",
+  "decade": "80s",
+  "year": 1981,
+  "tag": "Bruce's pick"
+ },
+ {
+  "title": "Sweet Caroline",
+  "artist": "Neil Diamond",
+  "decade": "60s",
+  "year": 1969,
+  "tag": "In the set"
+ },
+ {
+  "title": "Pour Some Sugar on Me",
+  "artist": "Def Leppard",
+  "decade": "80s",
+  "year": 1987,
+  "tag": "On video"
+ },
+ {
+  "title": "Don't You (Forget About Me)",
+  "artist": "Simple Minds",
+  "decade": "80s",
+  "year": 1985,
+  "tag": "On video"
+ },
+ {
+  "title": "Stacey's Mom",
+  "artist": "Fountains of Wayne",
+  "decade": "00s",
+  "year": 2003,
+  "tag": "On video"
+ },
+ {
+  "title": "Separate Ways (Worlds Apart)",
+  "artist": "Journey",
+  "decade": "80s",
+  "year": 1983,
+  "tag": "In the set"
+ },
+ {
+  "title": "Africa",
+  "artist": "Toto",
+  "decade": "80s",
+  "year": 1982,
+  "tag": "In the set"
+ },
+ {
+  "title": "You Oughta Know",
+  "artist": "Alanis Morissette",
+  "decade": "90s",
+  "year": 1995,
+  "tag": "In the set"
+ },
+ {
+  "title": "Uptown Funk",
+  "artist": "Mark Ronson ft. Bruno Mars",
+  "decade": "10s",
+  "year": 2014,
+  "tag": "In the set"
+ },
+ {
+  "title": "Let's Go Crazy",
+  "artist": "Prince",
+  "decade": "80s",
+  "year": 1984,
+  "tag": "On video"
+ },
+ {
+  "title": "Raspberry Beret",
+  "artist": "Prince",
+  "decade": "80s",
+  "year": 1985,
+  "tag": "In the set"
+ },
+ {
+  "title": "Since U Been Gone",
+  "artist": "Kelly Clarkson",
+  "decade": "00s",
+  "year": 2004,
+  "tag": "In the set"
+ },
+ {
+  "title": "Tom Sawyer",
+  "artist": "Rush",
+  "decade": "80s",
+  "year": 1981,
+  "tag": "In the set"
+ },
+ {
+  "title": "Rosanna",
+  "artist": "Toto",
+  "decade": "80s",
+  "year": 1982,
+  "tag": "In the set"
+ },
+ {
+  "title": "Fight for Your Right",
+  "artist": "Beastie Boys",
+  "decade": "80s",
+  "year": 1987,
+  "tag": "Bruce's pick"
+ },
+ {
+  "title": "Another One Bites the Dust",
+  "artist": "Queen",
+  "decade": "80s",
+  "year": 1980,
+  "tag": ""
+ },
+ {
+  "title": "Call Me",
+  "artist": "Blondie",
+  "decade": "80s",
+  "year": 1980,
+  "tag": ""
+ },
+ {
+  "title": "Hit Me with Your Best Shot",
+  "artist": "Pat Benatar",
+  "decade": "80s",
+  "year": 1980,
+  "tag": ""
+ },
+ {
+  "title": "Back in Black",
+  "artist": "AC/DC",
+  "decade": "80s",
+  "year": 1980,
+  "tag": ""
+ },
+ {
+  "title": "Jessie's Girl",
+  "artist": "Rick Springfield",
+  "decade": "80s",
+  "year": 1981,
+  "tag": ""
+ },
+ {
+  "title": "Start Me Up",
+  "artist": "The Rolling Stones",
+  "decade": "80s",
+  "year": 1981,
+  "tag": ""
+ },
+ {
+  "title": "Eye of the Tiger",
+  "artist": "Survivor",
+  "decade": "80s",
+  "year": 1982,
+  "tag": ""
+ },
+ {
+  "title": "Jack & Diane",
+  "artist": "John Cougar",
+  "decade": "80s",
+  "year": 1982,
+  "tag": ""
+ },
+ {
+  "title": "Hurts So Good",
+  "artist": "John Cougar",
+  "decade": "80s",
+  "year": 1982,
+  "tag": ""
+ },
+ {
+  "title": "I Love Rock 'n' Roll",
+  "artist": "Joan Jett & the Blackhearts",
+  "decade": "80s",
+  "year": 1982,
+  "tag": ""
+ },
+ {
+  "title": "Billie Jean",
+  "artist": "Michael Jackson",
+  "decade": "80s",
+  "year": 1983,
+  "tag": ""
+ },
+ {
+  "title": "Every Breath You Take",
+  "artist": "The Police",
+  "decade": "80s",
+  "year": 1983,
+  "tag": ""
+ },
+ {
+  "title": "Sweet Dreams (Are Made of This)",
+  "artist": "Eurythmics",
+  "decade": "80s",
+  "year": 1983,
+  "tag": ""
+ },
+ {
+  "title": "Total Eclipse of the Heart",
+  "artist": "Bonnie Tyler",
+  "decade": "80s",
+  "year": 1983,
+  "tag": ""
+ },
+ {
+  "title": "Jump",
+  "artist": "Van Halen",
+  "decade": "80s",
+  "year": 1984,
+  "tag": ""
+ },
+ {
+  "title": "Footloose",
+  "artist": "Kenny Loggins",
+  "decade": "80s",
+  "year": 1984,
+  "tag": ""
+ },
+ {
+  "title": "Girls Just Want to Have Fun",
+  "artist": "Cyndi Lauper",
+  "decade": "80s",
+  "year": 1984,
+  "tag": ""
+ },
+ {
+  "title": "Take On Me",
+  "artist": "a-ha",
+  "decade": "80s",
+  "year": 1985,
+  "tag": ""
+ },
+ {
+  "title": "The Power of Love",
+  "artist": "Huey Lewis & the News",
+  "decade": "80s",
+  "year": 1985,
+  "tag": ""
+ },
+ {
+  "title": "Walking on Sunshine",
+  "artist": "Katrina & the Waves",
+  "decade": "80s",
+  "year": 1985,
+  "tag": ""
+ },
+ {
+  "title": "You Give Love a Bad Name",
+  "artist": "Bon Jovi",
+  "decade": "80s",
+  "year": 1986,
+  "tag": ""
+ },
+ {
+  "title": "Danger Zone",
+  "artist": "Kenny Loggins",
+  "decade": "80s",
+  "year": 1986,
+  "tag": ""
+ },
+ {
+  "title": "Higher Love",
+  "artist": "Steve Winwood",
+  "decade": "80s",
+  "year": 1986,
+  "tag": ""
+ },
+ {
+  "title": "Here I Go Again",
+  "artist": "Whitesnake",
+  "decade": "80s",
+  "year": 1987,
+  "tag": ""
+ },
+ {
+  "title": "With or Without You",
+  "artist": "U2",
+  "decade": "80s",
+  "year": 1987,
+  "tag": ""
+ },
+ {
+  "title": "Sweet Child O' Mine",
+  "artist": "Guns N' Roses",
+  "decade": "80s",
+  "year": 1988,
+  "tag": ""
+ },
+ {
+  "title": "Kokomo",
+  "artist": "The Beach Boys",
+  "decade": "80s",
+  "year": 1988,
+  "tag": ""
+ },
+ {
+  "title": "Don't Worry, Be Happy",
+  "artist": "Bobby McFerrin",
+  "decade": "80s",
+  "year": 1988,
+  "tag": ""
+ },
+ {
+  "title": "Love Shack",
+  "artist": "The B-52's",
+  "decade": "80s",
+  "year": 1989,
+  "tag": ""
+ },
+ {
+  "title": "Like a Prayer",
+  "artist": "Madonna",
+  "decade": "80s",
+  "year": 1989,
+  "tag": ""
+ },
+ {
+  "title": "Free Fallin'",
+  "artist": "Tom Petty",
+  "decade": "80s",
+  "year": 1989,
+  "tag": ""
+ },
+ {
+  "title": "Wild Thing",
+  "artist": "Tone Lōc",
+  "decade": "80s",
+  "year": 1989,
+  "tag": ""
+ },
+ {
+  "title": "Ice Ice Baby",
+  "artist": "Vanilla Ice",
+  "decade": "90s",
+  "year": 1990,
+  "tag": ""
+ },
+ {
+  "title": "U Can't Touch This",
+  "artist": "MC Hammer",
+  "decade": "90s",
+  "year": 1990,
+  "tag": ""
+ },
+ {
+  "title": "Vogue",
+  "artist": "Madonna",
+  "decade": "90s",
+  "year": 1990,
+  "tag": ""
+ },
+ {
+  "title": "Nothing Compares 2 U",
+  "artist": "Sinéad O'Connor",
+  "decade": "90s",
+  "year": 1990,
+  "tag": ""
+ },
+ {
+  "title": "Smells Like Teen Spirit",
+  "artist": "Nirvana",
+  "decade": "90s",
+  "year": 1991,
+  "tag": ""
+ },
+ {
+  "title": "Losing My Religion",
+  "artist": "R.E.M.",
+  "decade": "90s",
+  "year": 1991,
+  "tag": ""
+ },
+ {
+  "title": "Black or White",
+  "artist": "Michael Jackson",
+  "decade": "90s",
+  "year": 1991,
+  "tag": ""
+ },
+ {
+  "title": "Jump Around",
+  "artist": "House of Pain",
+  "decade": "90s",
+  "year": 1992,
+  "tag": ""
+ },
+ {
+  "title": "Baby Got Back",
+  "artist": "Sir Mix-a-Lot",
+  "decade": "90s",
+  "year": 1992,
+  "tag": ""
+ },
+ {
+  "title": "Under the Bridge",
+  "artist": "Red Hot Chili Peppers",
+  "decade": "90s",
+  "year": 1992,
+  "tag": ""
+ },
+ {
+  "title": "Achy Breaky Heart",
+  "artist": "Billy Ray Cyrus",
+  "decade": "90s",
+  "year": 1992,
+  "tag": ""
+ },
+ {
+  "title": "What's Up?",
+  "artist": "4 Non Blondes",
+  "decade": "90s",
+  "year": 1993,
+  "tag": ""
+ },
+ {
+  "title": "Two Princes",
+  "artist": "Spin Doctors",
+  "decade": "90s",
+  "year": 1993,
+  "tag": ""
+ },
+ {
+  "title": "Whoomp! (There It Is)",
+  "artist": "Tag Team",
+  "decade": "90s",
+  "year": 1993,
+  "tag": ""
+ },
+ {
+  "title": "Hold My Hand",
+  "artist": "Hootie & the Blowfish",
+  "decade": "90s",
+  "year": 1994,
+  "tag": ""
+ },
+ {
+  "title": "Basket Case",
+  "artist": "Green Day",
+  "decade": "90s",
+  "year": 1994,
+  "tag": ""
+ },
+ {
+  "title": "Shine",
+  "artist": "Collective Soul",
+  "decade": "90s",
+  "year": 1994,
+  "tag": ""
+ },
+ {
+  "title": "Only Wanna Be with You",
+  "artist": "Hootie & the Blowfish",
+  "decade": "90s",
+  "year": 1995,
+  "tag": ""
+ },
+ {
+  "title": "Wonderwall",
+  "artist": "Oasis",
+  "decade": "90s",
+  "year": 1995,
+  "tag": ""
+ },
+ {
+  "title": "Gangsta's Paradise",
+  "artist": "Coolio",
+  "decade": "90s",
+  "year": 1995,
+  "tag": ""
+ },
+ {
+  "title": "Macarena",
+  "artist": "Los del Río",
+  "decade": "90s",
+  "year": 1996,
+  "tag": ""
+ },
+ {
+  "title": "Ironic",
+  "artist": "Alanis Morissette",
+  "decade": "90s",
+  "year": 1996,
+  "tag": ""
+ },
+ {
+  "title": "Counting Blue Cars",
+  "artist": "Dishwalla",
+  "decade": "90s",
+  "year": 1996,
+  "tag": ""
+ },
+ {
+  "title": "Semi-Charmed Life",
+  "artist": "Third Eye Blind",
+  "decade": "90s",
+  "year": 1997,
+  "tag": ""
+ },
+ {
+  "title": "Tubthumping",
+  "artist": "Chumbawamba",
+  "decade": "90s",
+  "year": 1997,
+  "tag": ""
+ },
+ {
+  "title": "MMMBop",
+  "artist": "Hanson",
+  "decade": "90s",
+  "year": 1997,
+  "tag": ""
+ },
+ {
+  "title": "Wannabe",
+  "artist": "Spice Girls",
+  "decade": "90s",
+  "year": 1997,
+  "tag": ""
+ },
+ {
+  "title": "Iris",
+  "artist": "Goo Goo Dolls",
+  "decade": "90s",
+  "year": 1998,
+  "tag": ""
+ },
+ {
+  "title": "Closing Time",
+  "artist": "Semisonic",
+  "decade": "90s",
+  "year": 1998,
+  "tag": ""
+ },
+ {
+  "title": "Gettin' Jiggy wit It",
+  "artist": "Will Smith",
+  "decade": "90s",
+  "year": 1998,
+  "tag": ""
+ },
+ {
+  "title": "All Star",
+  "artist": "Smash Mouth",
+  "decade": "90s",
+  "year": 1999,
+  "tag": ""
+ },
+ {
+  "title": "Smooth",
+  "artist": "Santana feat. Rob Thomas",
+  "decade": "90s",
+  "year": 1999,
+  "tag": ""
+ },
+ {
+  "title": "Livin' la Vida Loca",
+  "artist": "Ricky Martin",
+  "decade": "90s",
+  "year": 1999,
+  "tag": ""
+ },
+ {
+  "title": "I Want It That Way",
+  "artist": "Backstreet Boys",
+  "decade": "90s",
+  "year": 1999,
+  "tag": ""
+ }
+]

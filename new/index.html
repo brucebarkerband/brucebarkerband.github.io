@@ -1,0 +1,737 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>The Bruce Barker Band · Time travel through the 80s &amp; 90s</title>
+<meta name="description" content="The Bruce Barker Band: 80s and 90s reunions, parties, festivals and fundraisers across Indiana.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ccircle cx=%2250%22 cy=%2250%22 r=%2246%22 fill=%22%23ff3fa4%22/%3E%3Ctext x=%2250%22 y=%2266%22 font-size=%2244%22 text-anchor=%22middle%22 fill=%22%23fff%22 font-family=%22Arial Black,sans-serif%22%3EBBB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Graduate&family=Permanent+Marker&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800&family=VT323&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0b0720; --night:#120a36; --violet:#2a1468; --plum:#4b1670;
+  --pink:#ff3fa4; --pink-soft:#ff7cc4; --cyan:#3ff3ff; --lime:#a6ff4d; --sun:#ffb23e; --sun2:#ff5e7a; --gold:#ffd54a;
+  --paper:#f6f1ff; --mute:#b7acd9;
+  --glow-pink:0 0 6px #ff3fa4,0 0 18px #ff3fa4,0 0 42px rgba(255,63,164,.65);
+  --glow-cyan:0 0 6px #3ff3ff,0 0 18px #3ff3ff,0 0 42px rgba(63,243,255,.55);
+  --head:"Graduate","Rockwell",serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--ink);color:var(--paper);font-family:"DM Sans",system-ui,sans-serif;font-size:17px;line-height:1.55;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+.grain{position:fixed;inset:0;pointer-events:none;z-index:90;opacity:.08;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.scan{position:fixed;inset:0;pointer-events:none;z-index:89;background:repeating-linear-gradient(0deg,rgba(0,0,0,.12) 0 1px,transparent 1px 3px);opacity:.3}
+.confirm{display:inline-block;font:700 11px/1.2 "DM Sans";letter-spacing:.08em;text-transform:uppercase;color:var(--gold);border:1.5px dashed rgba(255,213,74,.7);border-radius:8px;padding:4px 8px;vertical-align:middle;white-space:nowrap}
+body.clean .confirm{display:none}
+
+/* ---------- NAV ---------- */
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px clamp(16px,3vw,32px);background:linear-gradient(180deg,rgba(11,7,32,.92),rgba(11,7,32,.55) 70%,rgba(11,7,32,0))}
+.nav .mark{font-family:"Permanent Marker";color:var(--lime);font-size:18px;text-decoration:none;letter-spacing:.5px;text-shadow:0 0 12px rgba(166,255,77,.5);display:flex;align-items:center;min-height:44px}
+.nav .mark b{font-family:var(--head);font-weight:400;color:var(--cyan);margin-left:6px;text-shadow:var(--glow-cyan)}
+.nav .links{display:flex;gap:4px;align-items:center}
+.nav .links a{font-size:14px;font-weight:700;text-decoration:none;padding:12px 14px;border-radius:99px;color:var(--paper);opacity:.88}
+.nav .links a:hover{opacity:1;background:rgba(255,255,255,.08)}
+.nav .links a.cta{background:var(--pink);opacity:1;box-shadow:0 0 22px rgba(255,63,164,.55)}
+.nav .mark,.nav .links a{white-space:nowrap}
+@media(max-width:380px){.nav{padding-inline:12px}.nav .mark{font-size:15px}.nav .links a.cta{padding:12px 13px}}
+@media(max-width:860px){.nav .links a:not(.cta){display:none}}
+
+/* ---------- HERO: the real neon logo is the background ---------- */
+.hero{position:relative;min-height:100svh;overflow:hidden;isolation:isolate;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:72px 16px 54px}
+.hero-bg{position:absolute;inset:-10%;z-index:-3;background:#140b45 url(img/neon-logo.jpg) center 40%/cover;filter:blur(56px) saturate(1.35) brightness(.55)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:
+  radial-gradient(ellipse 70% 60% at 50% 46%,transparent 35%,rgba(11,7,32,.55) 100%),
+  linear-gradient(180deg,rgba(11,7,32,.5) 0,transparent 16%,transparent 78%,var(--ink) 100%)}
+.stars{position:absolute;inset:0 0 40% 0;z-index:-1;background-image:
+  radial-gradient(1.5px 1.5px at 8% 22%,#fff,transparent),radial-gradient(1px 1px at 18% 12%,#fff,transparent),
+  radial-gradient(1.5px 1.5px at 84% 30%,#ffd5f0,transparent),radial-gradient(1px 1px at 92% 10%,#fff,transparent),
+  radial-gradient(1.5px 1.5px at 12% 46%,#c9f9ff,transparent),radial-gradient(1px 1px at 88% 52%,#fff,transparent);animation:twinkle 5s ease-in-out infinite alternate}
+@keyframes twinkle{to{opacity:.5}}
+.stage{position:relative;width:min(100%,calc(100svh - 215px),760px);min-width:min(100%,300px)}
+.logo{position:relative;width:100%;aspect-ratio:1;
+  -webkit-mask:linear-gradient(90deg,transparent,#000 11%,#000 89%,transparent),linear-gradient(180deg,transparent,#000 7%,#000 88%,transparent);
+  -webkit-mask-composite:source-in;
+  mask:linear-gradient(90deg,transparent,#000 11%,#000 89%,transparent),linear-gradient(180deg,transparent,#000 7%,#000 88%,transparent);
+  mask-composite:intersect}
+.logo img{width:100%;height:100%;object-fit:cover}
+
+/* cassette (from Look B), tucked in like Look A's old sticker */
+.cas{--shell:#17141f;--shell-2:#2a2536;--tape:#5a3a26;--label:#f2e8d2;--line:#d9c9a4;--ink2:#1c1830;
+  position:absolute;right:-30%;top:9%;width:38%;max-width:300px;z-index:3;transform:rotate(8deg);animation:bob 6s ease-in-out infinite;text-decoration:none;display:block}
+@keyframes bob{50%{transform:rotate(5deg) translateY(-8px)}}
+.cas .face{position:relative;width:100%;aspect-ratio:1.58;border-radius:4.2%/6.6%;container-type:inline-size;
+  background:radial-gradient(120% 90% at 30% 0%,rgba(255,255,255,.16),transparent 50%),linear-gradient(160deg,var(--shell-2),var(--shell) 55%,#0d0b12);
+  box-shadow:0 26px 50px -14px rgba(0,0,0,.75),0 0 0 2px rgba(255,63,164,.55),0 0 34px rgba(255,63,164,.35),0 2px 0 rgba(255,255,255,.08) inset}
+.cas .screw{position:absolute;width:3.2%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 35%,#8a8496,#3a3546);box-shadow:inset 0 0 0 1px #000}
+.cas .s1{left:2.6%;top:4%}.cas .s2{right:2.6%;top:4%}.cas .s3{left:2.6%;bottom:5%}.cas .s4{right:2.6%;bottom:5%}
+.cas .label{position:absolute;left:6%;right:6%;top:7%;height:64%;border-radius:2.4cqw;background:var(--label);overflow:hidden}
+.cas .stripes{position:absolute;left:0;right:0;bottom:15%;height:24%;background:linear-gradient(#ff7a1a 0 25%,var(--pink) 25% 50%,#16cfe3 50% 75%,#a8e82c 75%)}
+.cas .top{position:absolute;left:4%;right:4%;top:6%;display:flex;align-items:flex-start;gap:3cqw}
+.cas .badge{flex:none;width:9cqw;aspect-ratio:1;display:grid;place-items:center;background:var(--ink2);color:var(--label);font:400 6cqw/1 var(--head);border-radius:1cqw}
+.cas .lines{flex:1;min-width:0}
+.cas .hand{font:400 4.6cqw/1.05 "Permanent Marker";color:var(--ink2);white-space:nowrap}
+.cas .rule{height:1px;background:var(--line);margin-top:1.4cqw}
+.cas .sub{font:400 3.2cqw/1.1 "Permanent Marker";color:#2442b5;margin-top:1.2cqw;white-space:nowrap}
+.cas .lfoot{position:absolute;left:4%;right:4%;bottom:3%;display:flex;justify-content:space-between;font:700 2.4cqw/1 "DM Sans";letter-spacing:.1em;color:var(--ink2)}
+.cas .window{position:absolute;left:25%;right:25%;top:31%;height:22%;border-radius:2cqw;background:linear-gradient(180deg,rgba(40,30,55,.92),rgba(10,8,16,.96));box-shadow:inset 0 2px 6px rgba(0,0,0,.8),0 0 0 .6cqw #e9dfc6;overflow:hidden;z-index:2}
+.cas .reel{position:absolute;top:50%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);background:radial-gradient(circle,transparent 34%,var(--tape) 35%,#3d2618 100%)}
+.cas .reel.l{left:22%;width:74%}.cas .reel.r{left:78%;width:42%}
+.cas .hubs{position:absolute;left:0;right:0;top:31%;height:22%;z-index:3}
+.cas .hub{position:absolute;top:50%;width:13cqw;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);
+  background:conic-gradient(from 0deg,#f4efe4 0 10%,transparent 10% 16.6%,#f4efe4 16.6% 26.6%,transparent 26.6% 33.3%,#f4efe4 33.3% 43.3%,transparent 43.3% 50%,#f4efe4 50% 60%,transparent 60% 66.6%,#f4efe4 66.6% 76.6%,transparent 76.6% 83.3%,#f4efe4 83.3% 93.3%,transparent 93.3%);
+  -webkit-mask:radial-gradient(circle,transparent 28%,#000 29% 62%,transparent 63%,transparent 80%,#000 81%);mask:radial-gradient(circle,transparent 28%,#000 29% 62%,transparent 63%,transparent 80%,#000 81%);
+  animation:hub 3.2s linear infinite}
+.cas .hub.l{left:36%}.cas .hub.r{left:64%}
+@keyframes hub{to{transform:translate(-50%,-50%) rotate(360deg)}}
+.cas .foot{position:absolute;left:20%;right:20%;bottom:0;height:20%;background:linear-gradient(#24202e,#16131d);clip-path:polygon(7% 0,93% 0,100% 100%,0 100%)}
+.cas .cap{display:block;margin-top:14px;text-align:center;font:400 19px/1.1 VT323;letter-spacing:.14em;color:var(--cyan);text-shadow:0 0 10px rgba(63,243,255,.6);transform:rotate(-8deg)}
+
+.showchip{display:inline-flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:6px;padding:12px 22px;min-height:48px;border-radius:16px;border:2.5px solid var(--pink-soft);
+  font-weight:800;font-size:clamp(15px,1.6vw,18px);letter-spacing:.02em;background:rgba(11,7,32,.78);text-decoration:none;text-align:center;
+  box-shadow:var(--glow-pink),inset 0 0 18px rgba(255,63,164,.35);position:relative;z-index:2}
+.showchip .k{font-family:VT323;font-weight:400;font-size:1.25em;letter-spacing:.12em;color:var(--gold)}
+.scrollcue{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);font-family:VT323;font-size:18px;letter-spacing:.2em;color:var(--mute);opacity:.8;white-space:nowrap}
+@media(min-width:721px) and (max-width:1100px){.cas{right:-1%;top:auto;bottom:1%;width:30%;transform:rotate(-7deg)}.cas .cap{display:none}}
+@media(max-width:720px){
+  .hero{min-height:auto;padding:70px 12px 46px;justify-content:flex-start}
+  .stage{width:100%}
+  .cas{right:-1%;top:auto;bottom:-15%;width:44%;transform:rotate(-7deg)}
+  @keyframes bob{50%{transform:rotate(-4deg) translateY(-5px)}}
+  .cas .cap{display:none}
+  .showchip{align-self:flex-start;margin-top:10px;max-width:56%;padding:10px 14px;font-size:14px;gap:2px 8px;justify-content:flex-start;text-align:left}
+  .scrollcue{display:none}
+}
+
+/* ---------- MARQUEE (song scroller, from data) ---------- */
+.marquee{border-block:2px solid #ff3fa455;background:#0e0828;overflow:hidden;position:relative;z-index:1}
+.marquee .track{display:flex;gap:42px;white-space:nowrap;padding:16px 0;animation:mq var(--mqd,60s) linear infinite;width:max-content}
+.marquee span{font-family:var(--head);font-size:clamp(17px,2vw,22px);letter-spacing:.03em;color:var(--paper)}
+.marquee span i{font-style:normal;color:var(--pink);margin-left:42px;text-shadow:var(--glow-pink)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ---------- SECTIONS ---------- */
+section{position:relative;padding:clamp(64px,9vw,120px) 0}
+.eyebrow{font-family:VT323;font-size:22px;letter-spacing:.18em;text-transform:uppercase;color:var(--cyan);text-shadow:0 0 10px rgba(63,243,255,.6)}
+h2{font-family:var(--head);font-weight:400;font-size:clamp(32px,5vw,66px);line-height:1;text-transform:uppercase;letter-spacing:.01em;margin:.2em 0 .35em}
+h2 .neon{color:transparent;-webkit-text-stroke:1.5px #ffd1ea;text-shadow:var(--glow-pink)}
+h2 .script{font-family:"Permanent Marker";text-transform:none;color:var(--lime);font-size:.7em;display:inline-block;transform:rotate(-4deg);text-shadow:0 0 18px rgba(166,255,77,.45)}
+.lede{font-size:clamp(17px,1.6vw,20px);color:#ddd5f5;max-width:640px}
+
+/* next show ticket (no longer overlaps the song scroller) */
+.showsec{padding:clamp(40px,6vw,72px) 0 0}
+.ticket{display:grid;grid-template-columns:1.25fr 1fr;border-radius:26px;overflow:hidden;background:linear-gradient(135deg,#1b0f4d,#2a0f4f);border:1.5px solid #ffffff1c;
+  box-shadow:0 40px 80px rgba(0,0,0,.55),0 0 0 1px #ff3fa430,0 0 60px rgba(255,63,164,.18)}
+.ticket .l{padding:clamp(22px,4vw,46px);position:relative}
+.ticket .r{position:relative;min-height:260px;background:url(img/band-fountain-park.jpg) 50% 30%/cover}
+.ticket .r::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#220e4e 0%,rgba(34,14,78,.1) 35%,transparent)}
+.ticket .r::after{content:"";position:absolute;left:-14px;top:0;bottom:0;width:28px;background:radial-gradient(circle at 50% 14px,var(--ink) 9px,transparent 10px) 0 0/28px 28px repeat-y}
+.when{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:8px 0 12px}
+.when .d{font-family:var(--head);font-size:clamp(50px,7vw,92px);line-height:.85;color:var(--gold);text-shadow:0 0 24px rgba(255,213,74,.45)}
+.when .m{font-family:VT323;font-size:28px;letter-spacing:.12em;color:var(--pink-soft)}
+.where{font-size:clamp(20px,2.2vw,26px);font-weight:800}
+.meta{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-top:6px;font-family:VT323;font-size:22px;letter-spacing:.08em;color:var(--cyan)}
+.why{margin-top:12px;color:#d8cff3;max-width:540px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{appearance:none;border:0;cursor:pointer;font:800 16px/1.1 "DM Sans";min-height:50px;padding:15px 22px;border-radius:999px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:10px;transition:transform .2s,box-shadow .2s;text-align:center}
+.btn:hover{transform:translateY(-2px)}
+.btn.pink{background:var(--pink);color:#fff;box-shadow:0 10px 30px rgba(255,63,164,.45)}
+.btn.gold{background:var(--gold);color:#1a0b45;box-shadow:0 10px 30px rgba(255,213,74,.35)}
+.btn.ghost{background:transparent;color:var(--paper);box-shadow:inset 0 0 0 2px #ffffff40}
+.btn[disabled]{cursor:not-allowed;transform:none;background:#ffffff10;color:#cfc5ee;box-shadow:inset 0 0 0 2px #ffffff26}
+.btn[disabled] .confirm{margin-left:2px}
+.more{margin-top:18px;display:grid;gap:10px}
+.row{display:grid;grid-template-columns:150px 1fr auto;gap:16px;align-items:center;padding:14px 18px;border-radius:18px;background:#140a37;border:1px solid #ffffff1a}
+.row .rd{font-family:var(--head);color:var(--gold);font-size:20px}
+.row .rv{font-weight:700}.row .rv small{display:block;font-weight:500;color:var(--mute);font-size:14px}
+.nodates{padding:clamp(22px,4vw,40px)}
+@media(max-width:820px){.ticket{grid-template-columns:1fr}.ticket .r{min-height:190px;order:-1}.ticket .r::before{background:linear-gradient(0deg,#1b0f4d,transparent 60%)}.ticket .r::after{display:none}
+  .btns .btn{flex:1 1 100%}.row{grid-template-columns:1fr}.row .btn{width:100%}}
+
+/* pitch */
+.pitch{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,5vw,70px);align-items:center}
+.quote{font-family:"Permanent Marker";font-size:clamp(25px,3.2vw,42px);line-height:1.18;color:#fff;transform:rotate(-1.5deg)}
+.quote em{font-style:normal;color:var(--pink);text-shadow:var(--glow-pink)}
+.quote + .by{margin-top:18px;font-family:VT323;font-size:22px;letter-spacing:.14em;color:var(--mute)}
+.cartoon{position:relative;border-radius:28px;overflow:hidden;transform:rotate(2.5deg);box-shadow:0 30px 70px rgba(0,0,0,.6),0 0 0 8px #fff,0 0 0 9px #0002}
+.cartoon img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.cartoon .tag{position:absolute;left:14px;bottom:14px;background:var(--lime);color:#111;font:800 13px "DM Sans";padding:8px 12px;border-radius:10px;transform:rotate(-3deg)}
+.sets{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:34px}
+.set{border-radius:20px;padding:22px;background:linear-gradient(160deg,#21104f,#160a3a);border:1px solid #ffffff1a;position:relative;overflow:hidden}
+.set::before{content:attr(data-big);position:absolute;right:-6px;bottom:-22px;font-family:var(--head);font-size:110px;line-height:1;color:transparent;-webkit-text-stroke:1.5px #ffffff14}
+.set h3{font-family:var(--head);font-weight:400;font-size:24px;text-transform:uppercase}
+.set p{color:#d8cff3;font-size:16px}
+.set .n{font-family:VT323;font-size:22px;color:var(--cyan);letter-spacing:.1em}
+@media(max-width:860px){.pitch{grid-template-columns:1fr}.cartoon{max-width:420px;margin:auto}}
+@media(max-width:520px){.sets{grid-template-columns:1fr}}
+
+/* what's in it for me */
+.wiifm{padding-top:0}
+.wbox{border-radius:28px;padding:clamp(24px,4.5vw,56px);background:radial-gradient(90% 120% at 100% 0%,#3a1371 0%,transparent 60%),#120836;border:1.5px solid #3ff3ff33;box-shadow:0 0 50px rgba(63,243,255,.08)}
+.wbox h2{margin-top:.1em}
+.blist{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:16px 40px;margin-top:20px}
+.blist li{position:relative;padding-left:34px;font-size:clamp(17px,1.6vw,19px);color:#ece5ff}
+.blist li::before{content:"";position:absolute;left:4px;top:.5em;width:14px;height:14px;border-radius:50%;background:var(--c,var(--pink));box-shadow:0 0 12px var(--c,var(--pink))}
+.blist b{color:#fff}
+@media(max-width:760px){.blist{grid-template-columns:1fr}}
+
+/* jukebox: bigger screen inside the box, A column left, B column right */
+.jhead{text-align:center;max-width:780px;margin:0 auto 28px}
+.jbox{position:relative;max-width:900px;margin:0 auto;border-radius:450px 450px 34px 34px/230px 230px 34px 34px;padding:30px clamp(14px,4vw,48px) 26px;
+  background:linear-gradient(180deg,#3a1676,#1c0b45);border:3px solid var(--sun);
+  box-shadow:0 0 0 7px #2a0f55,0 0 0 10px var(--pink),0 0 70px rgba(255,63,164,.4),inset 0 0 50px rgba(255,178,62,.22)}
+.jarch{text-align:center;padding:4px 0 16px}
+.jlights{display:block;width:min(52%,380px);height:54px;margin:0 auto 6px;border-radius:60px 60px 0 0;background:repeating-linear-gradient(90deg,#ff3fa4 0 10px,#ffb23e 10px 20px,#3ff3ff 20px 30px);opacity:.85;animation:hue 6s linear infinite}
+@keyframes hue{to{filter:hue-rotate(360deg)}}
+.jarch h3{font-family:var(--head);font-weight:400;font-size:clamp(22px,3vw,32px);text-transform:uppercase;line-height:1}
+.jarch .sub{font-family:VT323;color:var(--gold);font-size:20px;letter-spacing:.14em;margin-top:4px}
+.glass{border-radius:18px;padding:10px;background:linear-gradient(180deg,#0c1230,#05030f);box-shadow:inset 0 0 0 2px #ffffff22,0 0 0 4px #ffb23e55,0 20px 50px rgba(0,0,0,.55)}
+.screen{position:relative;border-radius:12px;overflow:hidden;background:#000;aspect-ratio:16/9}
+.screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.screen .poster{position:absolute;inset:0;display:grid;place-items:center;background:url(../img/bruce-silhouette-crowd.jpg) center/cover;cursor:pointer}
+.screen .poster::after{content:"";position:absolute;inset:0;background:radial-gradient(circle,transparent,#0008)}
+.screen .play{position:relative;z-index:2;width:86px;height:86px;border-radius:50%;background:var(--pink);display:grid;place-items:center;box-shadow:var(--glow-pink)}
+.screen .play::before{content:"";border-left:26px solid #fff;border-top:16px solid transparent;border-bottom:16px solid transparent;margin-left:6px}
+.nowp{margin:14px 0 4px;text-align:center;font-family:VT323;font-size:22px;letter-spacing:.1em;color:var(--cyan);background:#0c0626;border-radius:10px;padding:8px 12px;border:1px solid #3ff3ff33}
+.picks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.pcol{display:grid;gap:10px;align-content:start}
+.pcol .side{font-family:VT323;font-size:20px;letter-spacing:.16em;color:var(--gold);text-align:center}
+.pick{all:unset;box-sizing:border-box;cursor:pointer;display:flex;gap:10px;align-items:center;min-height:52px;padding:10px 12px;border-radius:12px;background:#0c0626;border:1.5px solid #ffffff1f;font-weight:700;font-size:15px;line-height:1.2;transition:.2s}
+.pick b{font-family:VT323;font-weight:400;font-size:24px;color:var(--pink);min-width:30px}
+.pick:hover,.pick[aria-pressed=true]{border-color:var(--cyan);box-shadow:0 0 16px rgba(63,243,255,.4);background:#130a3a}
+.pick:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
+.grille{height:46px;margin:18px auto 0;width:70%;border-radius:12px;background:repeating-linear-gradient(90deg,#ffb23e 0 3px,transparent 3px 16px),#2a0f55;opacity:.55}
+@media(max-width:620px){.jbox{border-radius:200px 200px 24px 24px/110px 110px 24px 24px;padding:20px 10px 18px}.nowp{font-size:18px;letter-spacing:.06em;padding:8px}.jlights{height:38px}.glass{padding:6px}.pick{font-size:14px;padding:8px 10px;gap:6px}.pick b{font-size:21px;min-width:24px}.screen .play{width:68px;height:68px}.grille{height:30px}}
+
+/* giants (band bios kept as they were) */
+.giants .head{display:grid;grid-template-columns:1fr auto;align-items:end;gap:20px}
+.giants .head p.lede{max-width:460px}
+.giants h2{font-size:clamp(28px,3.6vw,50px);line-height:1.05}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+.card{position:relative;border-radius:22px;overflow:hidden;background:#140a37;border:1px solid #ffffff1a;display:flex;flex-direction:column;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.card:hover{transform:translateY(-6px) rotate(-.6deg);box-shadow:0 24px 50px rgba(0,0,0,.5),0 0 0 2px var(--c,var(--pink)),0 0 34px color-mix(in srgb,var(--c,var(--pink)) 45%,transparent)}
+.card .ph{position:relative;aspect-ratio:4/5;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover;filter:saturate(1.08) contrast(1.04);transition:transform .6s}
+.card:hover .ph img{transform:scale(1.05)}
+.card .ph img[src*="gary"]{object-position:22% 30%}
+.card .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,#140a37 98%)}
+.card .role{position:absolute;left:12px;top:12px;z-index:2;font:800 11px/1 "DM Sans";letter-spacing:.14em;text-transform:uppercase;padding:7px 10px;border-radius:99px;background:#0b0720cc;border:1.5px solid var(--c,var(--pink));color:#fff}
+.card .tx{padding:4px 18px 20px;margin-top:-34px;position:relative;z-index:2}
+.card h3{font-family:var(--head);font-weight:400;font-size:22px;line-height:1.05;text-transform:uppercase}
+.card blockquote{margin-top:10px;font-size:15px;color:#ddd5f5;line-height:1.5}
+.card blockquote::before{content:"“";font-family:Georgia,serif;color:var(--c,var(--pink));font-size:34px;line-height:0;vertical-align:-12px;margin-right:2px}
+.card.nophoto .ph{display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,#3a1676,#140a37)}
+.card.nophoto .ph svg{width:46%;stroke:var(--gold);fill:none;stroke-width:3;filter:drop-shadow(0 0 10px var(--gold))}
+.me{grid-column:span 4;display:grid;grid-template-columns:auto 1fr;align-items:stretch;border-radius:26px;overflow:hidden;background:linear-gradient(120deg,#3a0f4e,#1a0b45 60%);border:1.5px solid #ff3fa466;box-shadow:0 0 50px rgba(255,63,164,.18)}
+.me .ph{position:relative;width:clamp(240px,34vw,420px);cursor:pointer}
+.me .ph img.real{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.me .wig{position:absolute;left:50%;top:-6%;width:62%;transform:translate(-50%,-30%) rotate(-8deg) scale(.6);opacity:0;transition:.5s cubic-bezier(.3,1.6,.5,1);pointer-events:none;filter:drop-shadow(0 10px 20px #0008)}
+.me.rock .wig{opacity:1;transform:translate(-50%,0) rotate(-6deg) scale(1)}
+.me .hint{position:absolute;bottom:12px;left:12px;font:800 13px "DM Sans";background:var(--lime);color:#111;padding:10px 12px;border-radius:10px;letter-spacing:.04em}
+.me .tx{padding:clamp(24px,4vw,48px);display:flex;flex-direction:column;justify-content:center}
+.me .pre{font-family:"Permanent Marker";color:var(--lime);font-size:clamp(22px,2.6vw,32px);transform:rotate(-2deg);display:inline-block}
+.me h3{font-family:var(--head);font-weight:400;font-size:clamp(36px,5vw,70px);line-height:.95;margin:.12em 0 .25em;text-transform:uppercase}
+.me blockquote{font-size:clamp(17px,1.7vw,21px);color:#efe8ff;max-width:560px}
+.me .small{margin-top:14px;color:var(--mute);font-size:15px}
+@media(max-width:1020px){.cards{grid-template-columns:repeat(2,1fr)}.me{grid-column:span 2}}
+@media(max-width:620px){.cards{grid-template-columns:1fr 1fr;gap:12px}.card h3{font-size:17px}.card blockquote{font-size:14px}.card .tx{padding:4px 12px 14px}.card .role{font-size:10px;padding:6px 8px;left:8px;top:8px;letter-spacing:.1em}.me{grid-template-columns:1fr}.me .ph{width:100%;aspect-ratio:4/3}.giants .head{grid-template-columns:1fr}}
+
+/* by decades (from Look C), in place of the old graph */
+.decades{display:grid;gap:12px;margin-top:26px}
+.decade{display:grid;grid-template-columns:86px repeat(10,1fr);gap:8px;align-items:center}
+.decade>span{font-family:"Permanent Marker";font-size:24px;color:var(--pink);text-shadow:0 0 12px rgba(255,63,164,.45)}
+.yr{font-family:var(--head);font-size:17px;min-height:48px;background:#120836;border:1.5px solid #ffffff26;color:var(--paper);border-radius:10px;cursor:pointer;transition:background .15s,color .15s,border-color .15s,transform .15s}
+.yr:hover{border-color:var(--cyan)}
+.yr[aria-pressed="true"]{background:var(--pink);color:#fff;border-color:var(--pink);transform:translateY(-3px);box-shadow:0 6px 0 var(--gold),0 0 22px rgba(255,63,164,.5)}
+.yp-card{margin-top:34px;display:grid;grid-template-columns:minmax(220px,.8fr) 1.6fr;background:#120836;border-radius:22px;overflow:hidden;border:1.5px solid #ffffff1c;box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.yp-year{position:relative;padding:34px 30px;background:radial-gradient(90% 80% at 0% 0%,#4b1670,transparent 70%),#0e0628;display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.yp-year .big{font-family:var(--head);font-size:clamp(68px,8.4vw,112px);line-height:.85;color:transparent;-webkit-text-stroke:2px var(--gold);text-shadow:0 0 30px rgba(255,213,74,.25)}
+.yp-year .set2{font-family:"Permanent Marker";font-size:24px;color:var(--pink-soft);line-height:1.15}
+.yp-songs{padding:28px 32px 32px}
+.yp-songs h3{font-family:VT323;font-weight:400;font-size:22px;letter-spacing:.14em;color:var(--cyan);margin-bottom:8px;text-transform:uppercase}
+.yp-songs ol{list-style:none}
+.yp-songs li{display:flex;align-items:baseline;gap:14px;padding:13px 0;border-bottom:1px solid #ffffff1a;animation:rise .35s ease both}
+.yp-songs .t{font-weight:800;font-size:19px}
+.yp-songs .a{color:var(--mute);font-size:15px}
+.ytag{margin-left:auto;flex:none;font-size:12px;font-weight:800;color:var(--pink);border:1.5px solid var(--pink);border-radius:999px;padding:3px 10px;white-space:nowrap;box-shadow:0 0 10px rgba(255,63,164,.3)}
+.yp-foot{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;margin-top:22px}
+.yp-foot p{font-size:15px;color:var(--mute);max-width:40ch}
+@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(max-width:820px){.decade{grid-template-columns:repeat(5,1fr)}.decade>span{grid-column:1/-1}.yp-card{grid-template-columns:1fr}.yp-year{padding:22px;flex-direction:row;align-items:flex-end;flex-wrap:wrap;gap:8px 18px}.yp-year .big{font-size:64px}.yp-songs{padding:18px 20px 22px}.yp-songs li{flex-wrap:wrap;gap:2px 10px}.yp-songs .t{font-size:17px}.ytag{margin-left:0}.yp-foot .btn{width:100%}}
+
+/* booking: whiter form panel (Looks B/C), no phone number */
+.book{background:radial-gradient(100% 80% at 80% 0%,#3a1371 0%,transparent 60%),linear-gradient(180deg,#0b0720,#140a37)}
+.bookgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,70px);align-items:start}
+.perks{display:grid;gap:14px;margin-top:26px}
+.perks div{display:flex;gap:14px;align-items:flex-start;font-size:17px;color:#e4dcfa}
+.perks i{flex:none;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;font-style:normal;font-weight:800;background:#ff3fa422;color:var(--pink);border:1px solid #ff3fa466}
+.panel{border-radius:28px;padding:clamp(20px,3.4vw,40px);background:#fbf8f1;color:#1a0b45;border:1.5px solid #ffffff;
+  box-shadow:0 40px 80px rgba(0,0,0,.5),0 0 0 6px #ff3fa433,0 0 60px rgba(255,63,164,.25)}
+.panel h3{font-family:var(--head);font-weight:400;font-size:clamp(22px,2.4vw,28px);text-transform:uppercase;line-height:1.05}
+.panel .intro{color:#4a4170;font-size:16px;margin:6px 0 18px}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+.fld{display:grid;gap:6px;margin-bottom:14px}
+.fld>label,.fld>.lbl{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#3b2f66}
+.fld input,.fld textarea{font:500 17px "DM Sans";color:#1a0b45;background:#fff;border:1.5px solid #d6cce8;border-radius:14px;padding:13px 14px;min-height:50px;outline:none;transition:.2s;width:100%}
+.fld textarea{min-height:100px;resize:vertical}
+.fld input::placeholder,.fld textarea::placeholder{color:#958bb3}
+.fld input:focus,.fld textarea:focus{border-color:var(--pink);box-shadow:0 0 0 4px rgba(255,63,164,.15)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;position:relative}
+.chips input{position:absolute;opacity:0;pointer-events:none;left:0;top:0;width:1px;height:1px;margin:0}
+.chips label{cursor:pointer;font-size:15px;font-weight:700;color:#1a0b45;min-height:44px;display:inline-flex;align-items:center;padding:8px 15px;border-radius:99px;border:1.5px solid #cfc4e6;background:#fff;transition:.2s}
+.chips input:checked+label{background:var(--pink);border-color:var(--pink);color:#fff;box-shadow:0 0 14px rgba(255,63,164,.4)}
+.chips input:focus-visible+label{outline:3px solid #1a0b45;outline-offset:2px}
+.fine{font-size:14px;color:#6a5f8f;margin-top:10px;text-align:center}
+.done{display:none;text-align:center;padding:26px 6px}
+.done h3{font-family:var(--head);font-weight:400;font-size:30px;text-transform:uppercase}
+.done p{margin-top:8px}
+form.sent .body{display:none}form.sent .done{display:block}
+@media(max-width:860px){.bookgrid{grid-template-columns:1fr}}
+@media(max-width:480px){.f2{grid-template-columns:1fr}}
+
+/* alert */
+.alert{padding:0}
+.alertbox{position:relative;border-radius:30px;overflow:hidden;padding:clamp(24px,5vw,60px);display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;
+  background:linear-gradient(120deg,#ff3fa4 0%,#a12bd8 50%,#3d2bd8 100%);box-shadow:0 30px 80px rgba(161,43,216,.4)}
+.alertbox::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,#ffffff10 0 2px,transparent 2px 22px);pointer-events:none}
+.alertbox h2{color:#fff;margin:0}
+.alertbox p{position:relative;font-size:18px;color:#fff;opacity:.96;max-width:460px;margin-top:10px}
+.alertbox form{position:relative;display:grid;gap:10px}
+.alertbox input{font:600 17px "DM Sans";padding:15px 18px;min-height:52px;border-radius:14px;border:0;background:#fffffff2;color:#1a0b45;outline:none;width:100%}
+.alertbox input:focus{box-shadow:0 0 0 4px #ffffff66}
+.alertbox .btn{background:#0b0720;color:#fff;width:100%}
+.alertbox .afine{font-size:14px;color:#fff;opacity:.9}
+.alertbox .done h3{color:#fff}.alertbox .done p{color:#fff}
+@media(max-width:820px){.alertbox{grid-template-columns:1fr}}
+
+/* fund */
+.fund{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center;border-radius:26px;padding:clamp(22px,4vw,44px);background:#120836;border:1.5px dashed #ffd54a66}
+.tube{width:46px;height:200px;border-radius:30px;background:#0b0720;border:3px solid #fff;position:relative;overflow:hidden}
+.tube span{position:absolute;left:0;right:0;bottom:0;height:3%;background:linear-gradient(0deg,var(--sun2),var(--gold));transition:height 1.4s cubic-bezier(.2,.8,.2,1)}
+.fund.go .tube span{height:6%}
+.fund h3{font-family:var(--head);font-weight:400;font-size:clamp(24px,3vw,38px);line-height:1.05;text-transform:uppercase}
+.fund p{color:#ddd5f5;margin-top:10px;max-width:560px}
+.fund .goal{font-family:VT323;font-size:22px;color:var(--gold);letter-spacing:.1em;margin-top:12px}
+@media(max-width:700px){.fund{grid-template-columns:1fr}.thermo{display:flex;justify-content:center}.tube{height:140px}}
+
+/* side b: flip to the Piano Man */
+.sideb{display:grid;grid-template-columns:auto 1fr auto;gap:30px;align-items:center;border-radius:26px;padding:clamp(22px,3.6vw,40px);background:linear-gradient(120deg,#f7e9cf,#ffd7c2);color:#1a0b45;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.sideb img{width:clamp(110px,14vw,170px);transform:rotate(-8deg);filter:drop-shadow(0 12px 18px #0005)}
+.sideb .k{font-family:VT323;font-size:22px;letter-spacing:.14em;color:#c2185b}
+.sideb h3{font-family:"Permanent Marker";font-weight:400;font-size:clamp(28px,3.6vw,46px);line-height:1}
+.sideb p{font-size:17px;max-width:520px;margin-top:6px}
+.sideb .btn{background:#1a0b45;color:#fff}
+@media(max-width:760px){.sideb{grid-template-columns:1fr;text-align:center;justify-items:center}.sideb .btn{width:100%}}
+
+footer{padding:56px 0 34px;text-align:center;color:var(--mute);font-size:15px}
+footer .big{font-family:"Permanent Marker";color:var(--lime);font-size:26px}
+.draft{background:#07051a;border-top:1px solid #ffffff1a;font-size:13px;color:#a99fcf;text-align:center;padding:12px 16px}
+
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="grain"></div><div class="scan"></div>
+
+<header class="nav">
+  <a class="mark" href="#top">The Bruce Barker<b>BAND</b></a>
+  <nav class="links" aria-label="Main">
+    <a href="#show">Next show</a><a href="#jukebox">Watch</a><a href="#giants">The band</a><a href="#year">Your year</a><a class="cta" href="#book">Book us</a>
+  </nav>
+</header>
+
+<!-- HERO: the band's real neon logo is the background -->
+<section class="hero" id="top" aria-label="The Bruce Barker Band">
+  <div class="hero-bg" aria-hidden="true"></div><div class="stars" aria-hidden="true"></div>
+  <h1 class="sr">The Bruce Barker Band: time travel through the 80s and 90s</h1>
+  <div class="stage">
+    <!-- To swap in a sharper logo later, replace new/img/neon-logo.jpg (same file name). -->
+    <div class="logo"><img src="img/neon-logo.jpg" alt="The Bruce Barker Band neon logo: Time travel through the 80s and 90s" width="1100" height="1100" fetchpriority="high"></div>
+    <a class="cas" href="#sideb" aria-label="Side A is the full band. Side B, Bruce the Piano Man, is at the bottom of the page">
+      <div class="face" aria-hidden="true">
+        <i class="screw s1"></i><i class="screw s2"></i><i class="screw s3"></i><i class="screw s4"></i>
+        <div class="label">
+          <div class="top"><div class="badge">A</div><div class="lines"><div class="hand">The Bruce Barker Band</div><div class="rule"></div><div class="sub">80s set / 90s set · full band mode</div></div></div>
+          <div class="stripes"></div>
+          <div class="lfoot"><span>C-90</span><span>Indiana</span><span>Hi-Fi</span></div>
+        </div>
+        <div class="window"><div class="reel l"></div><div class="reel r"></div></div>
+        <div class="hubs"><i class="hub l"></i><i class="hub r"></i></div>
+        <div class="foot"></div>
+      </div>
+      <span class="cap" aria-hidden="true">SIDE A · PLAYING</span>
+    </a>
+  </div>
+  <a class="showchip" id="heroShow" href="#show"><span class="k">NEXT SHOW</span><span id="heroShowText">Loading dates…</span></a>
+  <div class="scrollcue" aria-hidden="true">▼ PRESS PLAY ▼</div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track" id="mq"></div></div>
+
+<!-- NEXT SHOW (from data/shows.json or the Google Sheet) -->
+<section class="showsec" id="show" aria-label="Next show">
+  <div class="wrap">
+    <div id="showBox"><article class="ticket"><div class="l"><div class="eyebrow">Next show</div><p class="why">Loading show dates…</p></div><div class="r" role="img" aria-label="The band together at Fountain Park"></div></article></div>
+    <div class="more" id="moreShows"></div>
+  </div>
+</section>
+
+<!-- PITCH -->
+<section>
+  <div class="wrap pitch">
+    <div class="reveal">
+      <div class="eyebrow">What you're in for</div>
+      <p class="quote">"As much 80s and 90s as you can possibly handle, with salt and pepper and a little seasoning of the 70s. We're going to absolutely <em>throw hammers at you.</em>"</p>
+      <p class="by">Bruce Barker, bandleader</p>
+      <div class="sets">
+        <div class="set" data-big="80s"><div class="n">SIDE A · 45 SONGS</div><h3>The 80s set</h3><p>Every song that jogs the memory of your time in high school. Class of '87, we got you.</p></div>
+        <div class="set" data-big="90s"><div class="n">SIDE B · 45 SONGS</div><h3>The 90s set</h3><p>Alt-rock, pop and the dance-floor fillers. Class of '97, your reunion soundtrack is ready.</p></div>
+      </div>
+    </div>
+    <figure class="cartoon reveal"><img src="../img/bruce-cartoon-piano.jpg" alt="Painted cartoon of Bruce grinning at the piano with a cheering crowd" loading="lazy"><span class="tag">Full band mode</span></figure>
+  </div>
+</section>
+
+<!-- WHAT'S IN IT FOR ME (the old pie chart's notes, as plain bullets) -->
+<section class="wiifm" id="for-you">
+  <div class="wrap">
+    <div class="wbox reveal">
+      <div class="eyebrow">A night with the BBB</div>
+      <h2>What's in it <span class="script">for me?</span></h2>
+      <ul class="blist">
+        <li style="--c:var(--pink)"><b>Music.</b> Real musicians, top-notch, all nine of us on stage.</li>
+        <li style="--c:var(--cyan)"><b>Laugh-out-loud.</b> You will get called out. Possibly by name. Possibly not your name.</li>
+        <li style="--c:var(--lime)"><b>Heart.</b> Two charity shows a year, minimum. Everyone leaves taken care of.</li>
+        <li style="--c:var(--sun)"><b>A little offended.</b> Being offended by a joke, then getting over it by the next chorus.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- JUKEBOX: the Bruce-Box with a bigger screen -->
+<section id="jukebox" style="padding-top:0">
+  <div class="wrap">
+    <div class="jhead reveal">
+      <div class="eyebrow">Watch the band</div>
+      <h2>Don't take our word <span class="script">for it.</span></h2>
+    </div>
+    <div class="jbox reveal">
+      <div class="jarch"><span class="jlights" aria-hidden="true"></span><h3>The Bruce-Box</h3><div class="sub">PICK A SONG · PRESS PLAY</div></div>
+      <div class="glass"><div class="screen" id="screen"><div class="poster" id="poster" role="button" tabindex="0" aria-label="Play video"><span class="play"></span></div></div></div>
+      <div class="nowp" id="nowp" aria-live="polite">NOW SELECTED: A1 · LIVING ON A PRAYER</div>
+      <div class="picks" id="picks"></div>
+      <div class="grille" aria-hidden="true"></div>
+    </div>
+  </div>
+</section>
+
+<!-- GIANTS -->
+<section class="giants" id="giants" style="background:linear-gradient(180deg,transparent,#120836 20%,#120836 80%,transparent)">
+  <div class="wrap">
+    <div class="head reveal">
+      <div>
+        <div class="eyebrow">Meet the band, in Bruce's words</div>
+        <h2>"If I see further, it's because I stand on the <span class="neon">shoulders of giants.</span>"</h2>
+      </div>
+      <p class="lede">Bruce didn't prepare these. We asked about each person, and this is what came out. All Purdue grads except one, and he grew up rooting for Purdue anyway.</p>
+    </div>
+    <div class="cards" id="cards"></div>
+  </div>
+</section>
+
+<!-- BY DECADES (from Look C), where the graph used to be -->
+<section id="year">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">By decades</div>
+      <h2>Pick your <span class="neon">senior year.</span></h2>
+      <p class="lede">Tap the year you graduated. Here's what was on the radio, and which ones you've already seen us play.</p>
+    </div>
+    <div class="decades" role="group" aria-label="Choose a year">
+      <div class="decade" id="d80"><span>the 80s</span></div>
+      <div class="decade" id="d90"><span>the 90s</span></div>
+    </div>
+    <div class="yp-card" aria-live="polite">
+      <div class="yp-year"><div class="big" id="ypBig">1987</div><div class="set2" id="ypSet">Straight out of the 80s set</div></div>
+      <div class="yp-songs">
+        <h3>On the radio that year</h3>
+        <ol id="ypList"></ol>
+        <div class="yp-foot">
+          <p>Each set runs 45 songs. Want one that isn't listed? Ask for it in the booking form.</p>
+          <a class="btn pink" id="ypBook" href="#book">Book us for the Class of '87</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOK -->
+<section class="book" id="book">
+  <div class="wrap bookgrid">
+    <div class="reveal">
+      <div class="eyebrow">Reunions · parties · festivals · fundraisers</div>
+      <h2>Book the band for <span class="script">your night.</span></h2>
+      <p class="lede">Planning the Class of '87 or '97 reunion? A 50th, a block party, a festival stage? Tell Bruce about your night and he'll get back to you himself.</p>
+      <div class="perks">
+        <div><i>1</i><span>Two full sets ready to go: 45 songs of the 80s, 45 of the 90s.</span></div>
+        <div><i>2</i><span>Eight musicians plus a trumpet that shows up when you least expect it.</span></div>
+        <div><i>3</i><span>Requests and shout-outs planned with you before the night, so your crowd feels it was built for them.</span></div>
+      </div>
+    </div>
+    <!-- GoHighLevel booking form goes here later: replace everything inside this div with the GHL embed. -->
+    <div id="booking-form-slot" class="reveal">
+      <form class="panel" id="bookform" novalidate>
+        <div class="body">
+          <h3>Tell Bruce about your night</h3>
+          <p class="intro">Two minutes. Your date, your crowd, your songs.</p>
+          <div class="fld"><span class="lbl" id="occ">What are we playing?</span>
+            <div class="chips" role="radiogroup" aria-labelledby="occ">
+              <input type="radio" name="occasion" id="t1" value="80s reunion" checked><label for="t1">80s reunion</label>
+              <input type="radio" name="occasion" id="t2" value="90s reunion"><label for="t2">90s reunion</label>
+              <input type="radio" name="occasion" id="t3" value="Private party"><label for="t3">Private party</label>
+              <input type="radio" name="occasion" id="t4" value="Festival / fair"><label for="t4">Festival / fair</label>
+              <input type="radio" name="occasion" id="t5" value="Corporate"><label for="t5">Corporate</label>
+              <input type="radio" name="occasion" id="t6" value="Fundraiser"><label for="t6">Fundraiser</label>
+              <input type="radio" name="occasion" id="t7" value="Other"><label for="t7">Other</label>
+            </div>
+          </div>
+          <div class="f2">
+            <div class="fld"><label for="bn">Your name</label><input id="bn" name="name" autocomplete="name"></div>
+            <div class="fld"><label for="be">Email</label><input id="be" name="email" type="email" autocomplete="email"></div>
+          </div>
+          <div class="f2">
+            <div class="fld"><label for="bp">Mobile</label><input id="bp" name="mobile" type="tel" autocomplete="tel"></div>
+            <div class="fld"><label for="by">Class year (if a reunion)</label><input id="by" name="class_year" inputmode="numeric" placeholder="1987"></div>
+          </div>
+          <div class="f2">
+            <div class="fld"><label for="bd">Event date</label><input id="bd" name="event_date" type="date"></div>
+            <div class="fld"><label for="bg">About how many guests?</label><input id="bg" name="guests" inputmode="numeric"></div>
+          </div>
+          <div class="f2">
+            <div class="fld"><label for="bc">City</label><input id="bc" name="city" autocomplete="address-level2" placeholder="Frankfort"></div>
+            <div class="fld"><label for="bv">Venue</label><input id="bv" name="venue" placeholder="Venue name"></div>
+          </div>
+          <div class="fld"><label for="bm">What would make the night unforgettable?</label><textarea id="bm" name="message" placeholder="Our class song was… The DJ at our last reunion…"></textarea></div>
+          <button class="btn pink" type="submit" style="width:100%">Send it to Bruce →</button>
+          <p class="fine">Preview form: it isn't connected yet, so nothing is sent.</p>
+        </div>
+        <div class="done" role="status"><h3>Thanks! Preview only.</h3><p>This form isn't connected yet, so nothing was sent. The real booking form goes here soon.</p></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ALERT -->
+<section class="alert" id="alert">
+  <div class="wrap">
+    <div class="alertbox reveal">
+      <div>
+        <h2>Get a Bruce Alert.</h2>
+        <p>Never miss a show. One text when we announce a date, one when it's happening. That's it. Promise. Mostly.</p>
+      </div>
+      <!-- GoHighLevel Bruce Alert form goes here later: replace everything inside this div with the GHL embed. -->
+      <div id="alert-form-slot">
+        <form id="alertform" novalidate>
+          <div class="body" style="display:grid;gap:10px">
+            <input name="first_name" placeholder="First name" aria-label="First name" autocomplete="given-name">
+            <input name="mobile" placeholder="Mobile number" type="tel" aria-label="Mobile number" autocomplete="tel">
+            <input name="email" placeholder="Email" type="email" aria-label="Email" autocomplete="email">
+            <button class="btn" type="submit">Put me on the list ⚡</button>
+            <span class="afine">Reply STOP anytime. Preview form: nothing is sent yet.</span>
+          </div>
+          <div class="done" role="status"><h3>You're in (almost).</h3><p>Preview only: this sign-up isn't connected yet, so nothing was sent.</p></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FUND -->
+<section style="padding-bottom:40px">
+  <div class="wrap">
+    <div class="fund reveal" id="fund">
+      <div>
+        <div class="eyebrow" style="color:var(--gold);text-shadow:none">A cause close to our hearts (and scalps)</div>
+        <h3>Bruce's Hair Restoration Fund</h3>
+        <p>"Proceeds go to charity. Mostly." Real talk: the band plays at least two shows a year for free, and every dollar goes to the community.</p>
+        <div class="goal">STATUS: FOLLICLY OPTIMISTIC</div>
+      </div>
+      <div class="thermo"><div class="tube"><span></span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SIDE B: flip to the Piano Man -->
+<section id="sideb" style="padding-top:40px">
+  <div class="wrap">
+    <div class="sideb reveal">
+      <img src="../img/cassette-wink.png" alt="" loading="lazy" onerror="this.style.display='none'">
+      <div>
+        <div class="k">FLIP THE TAPE · SIDE B</div>
+        <h3>Bruce the Piano Man</h3>
+        <p>The solo show. The Cactus legend. The guy who knows your name (or makes one up). Head to Side B for the piano bar.</p>
+      </div>
+      <a class="btn" href="https://brucethepianoman.com/">Flip to Side B →</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="big">The Bruce Barker Band</div>
+  <p>Time travel through the 80s and 90s · Indiana</p>
+</footer>
+<div class="draft">Preview: Look A v2 · not live yet</div>
+
+<script>
+/* ===== Where shows and songs come from =====
+   Leave these empty to use data/shows.json and data/songs.json.
+   To run the lists from a Google Sheet instead: File > Share > Publish to web > pick the tab > CSV,
+   then paste each link here. Column names must match the JSON fields:
+   shows: date (YYYY-MM-DD), display_date, time, venue, city, state, ticket_url, note
+   songs: title, artist, decade, year, tag  (tag = On video / Bruce's pick / In the set, or blank) */
+var SHEET_CSV = {shows:'', songs:''};
+
+(function(){
+  if(/[?&]clean=1/.test(location.search))document.body.classList.add('clean');
+  var MON=['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+  var DOW=['SUNDAY','MONDAY','TUESDAY','WEDNESDAY','THURSDAY','FRIDAY','SATURDAY'];
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+  function okUrl(u){return /^https?:\/\//i.test(String(u||'').trim())}
+  function confirmTag(t){return '<span class="confirm">CONFIRM '+esc(t)+'</span>'}
+
+  // ---- tiny CSV reader (handles quotes and commas inside quotes) ----
+  function parseCSV(text){
+    var rows=[],row=[],f='',q=false;
+    for(var i=0;i<text.length;i++){var c=text[i];
+      if(q){if(c==='"'){if(text[i+1]==='"'){f+='"';i++}else q=false}else f+=c}
+      else if(c==='"')q=true;else if(c===','){row.push(f);f=''}
+      else if(c==='\n'||c==='\r'){if(c==='\r'&&text[i+1]==='\n')i++;row.push(f);rows.push(row);row=[];f=''}
+      else f+=c}
+    if(f!==''||row.length){row.push(f);rows.push(row)}
+    rows=rows.filter(function(r){return r.some(function(x){return x.trim()!==''})});
+    if(!rows.length)return [];
+    var keys=rows.shift().map(function(k){return k.trim().toLowerCase().replace(/\s+/g,'_')});
+    return rows.map(function(r){var o={};keys.forEach(function(k,j){o[k]=(r[j]||'').trim()});return o});
+  }
+  function load(kind){
+    var url=SHEET_CSV[kind];
+    if(url)return fetch(url,{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error(kind+' sheet '+r.status);return r.text()}).then(parseCSV);
+    return fetch('data/'+kind+'.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(kind+'.json '+r.status);return r.json()});
+  }
+
+  // ---- shows ----
+  function parseDate(s){var m=/^(\d{4})-(\d{2})-(\d{2})/.exec(String(s||'').trim());return m?new Date(+m[1],+m[2]-1,+m[3]):null}
+  function tixBtn(s,big){
+    return okUrl(s.ticket_url)
+      ? '<a class="btn gold" href="'+esc(s.ticket_url.trim())+'" target="_blank" rel="noopener">Get tickets</a>'
+      : '<button class="btn" type="button" disabled aria-label="Ticket link coming soon">Tickets '+confirmTag('ticket link')+'</button>';
+  }
+  function renderShows(list){
+    var today=new Date();today.setHours(0,0,0,0);
+    var up=list.map(function(s){s._d=parseDate(s.date);return s}).filter(function(s){return s._d&&s._d>=today}).sort(function(a,b){return a._d-b._d});
+    var box=document.getElementById('showBox'),more=document.getElementById('moreShows'),chip=document.getElementById('heroShowText');
+    if(!up.length){
+      box.innerHTML='<article class="ticket reveal"><div class="l nodates"><div class="eyebrow">Next show</div><div class="when"><span class="d">SOON</span></div><p class="why">New dates are on the way. Get a Bruce Alert and you\'ll hear first.</p><div class="btns"><a class="btn pink" href="#alert">Get a Bruce Alert</a><a class="btn ghost" href="#book">Book us for your night</a></div></div><div class="r" role="img" aria-label="The band together at Fountain Park"></div></article>';
+      chip.textContent='New dates soon · get a Bruce Alert';document.getElementById('heroShow').href='#alert';more.innerHTML='';watch();return;
+    }
+    var s=up[0],d=s._d,place=[s.city,s.state].filter(Boolean).join(', ');
+    chip.textContent=(s.display_date||(DOW[d.getDay()].slice(0,3)+' '+MON[d.getMonth()]+' '+d.getDate()))+' · '+(s.venue||'')+(s.city?', '+s.city:'');
+    box.innerHTML='<article class="ticket reveal"><div class="l">'+
+      '<div class="eyebrow">Next show · full band</div>'+
+      '<div class="when"><span class="d">'+MON[d.getMonth()]+' '+d.getDate()+'</span><span class="m">'+DOW[d.getDay()]+'</span></div>'+
+      '<div class="where">'+esc(s.venue||'')+(place?' · '+esc(place):'')+'</div>'+
+      '<div class="meta"><span>TIME</span>'+(s.time?'<span>'+esc(s.time)+'</span>':confirmTag('time'))+'</div>'+
+      (s.note?'<p class="why">'+esc(s.note)+'</p>':'')+
+      '<div class="btns">'+tixBtn(s,true)+'<a class="btn pink" href="#alert">Get a Bruce Alert for this show</a><a class="btn ghost" href="#book">Book us for your night</a></div>'+
+      '</div><div class="r" role="img" aria-label="The band together at Fountain Park"></div></article>';
+    more.innerHTML=up.slice(1).map(function(s){var d=s._d;return '<div class="row reveal"><div class="rd">'+MON[d.getMonth()]+' '+d.getDate()+'</div><div class="rv">'+esc(s.venue||'')+' · '+esc([s.city,s.state].filter(Boolean).join(', '))+'<small>'+esc(s.display_date||'')+' · '+(s.time?esc(s.time):'Time '+confirmTag('time'))+(s.note?' · '+esc(s.note):'')+'</small></div>'+tixBtn(s)+'</div>'}).join('');
+    watch();
+  }
+  function showsFailed(){document.getElementById('showBox').innerHTML='<article class="ticket"><div class="l nodates"><div class="eyebrow">Next show</div><p class="why">We couldn\'t load the show list just now. Refresh the page to try again.</p><div class="btns"><a class="btn pink" href="#alert">Get a Bruce Alert</a></div></div><div class="r"></div></article>';document.getElementById('heroShowText').textContent='See our next show';}
+
+  // ---- songs: marquee + by-decades picker ----
+  var BYYEAR={},current=1987;
+  function renderSongs(list){
+    list=list.map(function(s){s.year=parseInt(s.year,10)||null;return s}).filter(function(s){return s.title});
+    // marquee: songs the band plays or has filmed (anything with a tag)
+    var set=list.filter(function(s){return s.tag}),t=document.getElementById('mq'),h='';
+    if(!set.length)set=list;
+    for(var k=0;k<2;k++)set.forEach(function(s){h+='<span>'+esc(s.title)+'<i>★</i></span>'});
+    t.innerHTML=h;t.style.setProperty('--mqd',Math.max(30,set.length*3.2)+'s');
+    BYYEAR={};list.forEach(function(s){if(s.year>=1980&&s.year<=1999)(BYYEAR[s.year]=BYYEAR[s.year]||[]).push(s)});
+    var d80=document.getElementById('d80'),d90=document.getElementById('d90');
+    for(var y=1980;y<=1999;y++){
+      var b=document.createElement('button');b.className='yr';b.type='button';b.dataset.y=y;b.textContent="'"+String(y).slice(2);
+      b.setAttribute('aria-label','Class of '+y);b.addEventListener('click',function(){pick(+this.dataset.y)});
+      (y<1990?d80:d90).appendChild(b);
+    }
+    pick(1987);
+  }
+  function pick(y){
+    current=y;
+    document.querySelectorAll('.yr').forEach(function(b){b.setAttribute('aria-pressed',+b.dataset.y===y?'true':'false')});
+    document.getElementById('ypBig').textContent=y;
+    document.getElementById('ypSet').textContent=y<1990?'Straight out of the 80s set':'Straight out of the 90s set';
+    var songs=BYYEAR[y]||[];
+    document.getElementById('ypList').innerHTML=songs.length?songs.map(function(s){
+      return '<li><span class="t">'+esc(s.title)+'</span><span class="a">'+esc(s.artist||'')+'</span>'+(s.tag?'<span class="ytag">'+esc(s.tag)+'</span>':'')+'</li>'}).join('')
+      :'<li><span class="a">No songs listed for this year yet. Ask for your favorite in the booking form.</span></li>';
+    document.getElementById('ypBook').textContent="Book us for the Class of '"+String(y).slice(2);
+  }
+  document.getElementById('ypBook').addEventListener('click',function(){
+    document.getElementById('by').value=current;
+    document.getElementById(current<1990?'t1':'t2').checked=true;
+  });
+
+  load('shows').then(renderShows).catch(function(e){console.warn(e);showsFailed()});
+  load('songs').then(renderSongs).catch(function(e){console.warn(e)});
+
+  // ---- jukebox: A column left, B column right ----
+  var vids=[["A1","Living on a Prayer","1142196685","9e585d4619"],["A2","Pour Some Sugar on Me","1147891293","597d81ed81"],["A3","Don't You Forget About Me","1168215559","f2452ec8cd"],["B1","Stacey's Mom","1142086763","5e55c0e4ed"],["B2","Let's Go Crazy","1221236366","1b9981a0b5"],["B3","Book Bruce Now (promo)","1162270589","a2afa8b102"]];
+  var picks=document.getElementById('picks'),scr=document.getElementById('screen'),nowp=document.getElementById('nowp'),cur=0,cols={};
+  ['A','B'].forEach(function(sd){var c=document.createElement('div');c.className='pcol';c.innerHTML='<div class="side">SIDE '+sd+'</div>';picks.appendChild(c);cols[sd]=c});
+  vids.forEach(function(v,i){var b=document.createElement('button');b.type='button';b.className='pick';b.setAttribute('aria-pressed',i===0);b.innerHTML="<b>"+v[0]+"</b><span>"+v[1]+"</span>";
+    b.onclick=function(){cur=i;picks.querySelectorAll('.pick').forEach(function(c,j){c.setAttribute('aria-pressed',j===i)});play(true)};cols[v[0][0]].appendChild(b)});
+  function play(auto){var v=vids[cur];nowp.textContent="NOW PLAYING: "+v[0]+" · "+v[1].toUpperCase();
+    scr.innerHTML='<iframe src="https://player.vimeo.com/video/'+v[2]+'?h='+v[3]+(auto?'&autoplay=1':'')+'&title=0&byline=0&portrait=0" allow="autoplay; fullscreen; picture-in-picture" title="'+v[1]+'"></iframe>'}
+  var poster=document.getElementById('poster');poster.onclick=function(){play(true)};poster.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();play(true)}};
+
+  // ---- giants (bios unchanged from Look A) ----
+  var M=[
+    ["BZ","Vocals · soprano","bz-vocals.jpg","My best friend since 1987. She is a sunshine explosion. Miss Positivity. The cup is never half empty, it's always half full.","var(--pink)"],
+    ["Susan","Vocals · alto","susan-vocals.jpg","When I was 16, she asked me to sing a duet with her in choir. She gave me the confidence that I could be worthy of a stage. She kick-started everything.","var(--sun)"],
+    ["Blake Watts","Drums","blake-watts-drums.jpg","Been playing with me since he was 18. Literally the best drummer I've ever heard. And as good as he is, his heart comes to the forefront.","var(--cyan)"],
+    ["Scott Pazera","Bass","scott-pazera-bass.jpg","A jazz professor. The glue. The maestro. Truly the professor of the band. He checks every chord.","var(--lime)"],
+    ["Gary Higgins","Keys","gary-higgins-keyboards.jpg","He finds the exact sound an 80s band used and recreates it on one teeny tiny keyboard. What took them fifteen.","var(--gold)"],
+    ["Michael Kelsey","Guitar","michael-kelsey-guitar.jpg","An absolute god of guitar. It's like he has five different hands. He's just so tasty with all his licks.","var(--pink)"],
+    ["JC Hatton","Vocals · high tenor","jc-hatton-vocals.jpg","We've sung together since Purdue. He's never had a bad day in his life. Pour Some Sugar on Me is JC's song now.","var(--cyan)"],
+    ["David Beering","Trumpet · sits in","","Comes up five or six times a night, does his little thing, and steals the show. Brings his trumpet to every gig.","var(--gold)"]
+  ];
+  var cards=document.getElementById('cards'),html="";
+  M.forEach(function(m){html+='<article class="card reveal'+(m[2]?'':' nophoto')+'" style="--c:'+m[4]+'"><div class="ph">'+(m[2]?'<img src="../img/'+m[2]+'" alt="'+m[0]+'" loading="lazy">':'<svg viewBox="0 0 120 80" aria-hidden="true"><path d="M8 40h60l14-14v28L68 40M82 26c14-8 26-8 30 0v28c-4 8-16 8-30 0M30 40v-10M40 40v-10M50 40v-10"/></svg>')+'<span class="role">'+m[1]+'</span></div><div class="tx"><h3>'+m[0]+'</h3><blockquote>'+m[3]+'</blockquote></div></article>'});
+  html+='<article class="me reveal" id="me"><div class="ph" role="button" tabindex="0" aria-label="Tap the wig"><img class="real" src="../img/bruce-thumbs-up-stage.jpg" alt="Bruce Barker on stage, thumbs up"><img class="wig" src="../img/sticker-bruce-wig.webp" alt="" onerror="this.remove()"><span class="hint">TAP FOR ROCK MODE 🤘</span></div><div class="tx"><span class="pre">…and then there’s me.</span><h3>Bruce Barker</h3><blockquote>"By light-years, I’m the worst musician on the stage. But I’m the face. And obviously, the hair."</blockquote><p class="small">Piano · vocals · the guy who’ll call you out, then buy you a round of applause.</p></div></article>';
+  cards.innerHTML=html;
+  var me=document.getElementById('me'),mp=me.querySelector('.ph');
+  function rock(){me.classList.toggle('rock');me.querySelector('.hint').textContent=me.classList.contains('rock')?'ROCK MODE: ON 🤘':'TAP FOR ROCK MODE 🤘'}
+  mp.onclick=rock;mp.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();rock()}};
+
+  // ---- forms: preview only, nothing is sent (GoHighLevel embeds replace them later) ----
+  ['bookform','alertform'].forEach(function(id){var f=document.getElementById(id);if(f)f.addEventListener('submit',function(e){e.preventDefault();f.classList.add('sent')})});
+
+  // ---- reveal on scroll ----
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');if(e.target.id==='fund')e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.1}):null;
+  function watch(){document.querySelectorAll('.reveal:not(.in)').forEach(function(el){io?io.observe(el):el.classList.add('in')});if(!io)document.getElementById('fund').classList.add('go')}
+  watch();
+})();
+</script>
+</body>
+</html>
