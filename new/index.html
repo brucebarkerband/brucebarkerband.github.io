@@ -521,10 +521,11 @@ footer .big{font-family:"Permanent Marker";color:var(--lime);font-size:26px}
             <div class="fld"><label for="bv">Venue</label><input id="bv" name="venue" placeholder="Venue name"></div>
           </div>
           <div class="fld"><label for="bm">What would make the night unforgettable?</label><textarea id="bm" name="message" placeholder="Our class song was… The DJ at our last reunion…"></textarea></div>
+          <input name="company_website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
           <button class="btn pink" type="submit" style="width:100%">Send it to Bruce →</button>
-          <p class="fine">Preview form: it isn't connected yet, so nothing is sent.</p>
+          <p class="fine" id="bookmsg">Bruce reads every one and replies within a day or two.</p>
         </div>
-        <div class="done" role="status"><h3>Thanks! Preview only.</h3><p>This form isn't connected yet, so nothing was sent. The real booking form goes here soon.</p></div>
+        <div class="done" role="status"><h3>Thanks! Bruce has it.</h3><p>Check your inbox for a confirmation email. Bruce will get back to you within a day or two.</p></div>
       </form>
     </div>
   </div>
@@ -536,20 +537,12 @@ footer .big{font-family:"Permanent Marker";color:var(--lime);font-size:26px}
     <div class="alertbox reveal">
       <div>
         <h2>Get a Bruce Alert.</h2>
-        <p>Never miss a show. One text when we announce a date, one when it's happening. That's it. Promise. Mostly.</p>
+        <p>Never miss a show. We'll email you when we announce a new date, with the ticket link. That's it. Promise. Mostly.</p>
       </div>
-      <!-- GoHighLevel Bruce Alert form goes here later: replace everything inside this div with the GHL embed. -->
+      <!-- Bruce Alert sign-up: GoHighLevel form "Bruce Alert Sign-up" (sub-account Bruce Barker Band) -->
       <div id="alert-form-slot">
-        <form id="alertform" novalidate>
-          <div class="body" style="display:grid;gap:10px">
-            <input name="first_name" placeholder="First name" aria-label="First name" autocomplete="given-name">
-            <input name="mobile" placeholder="Mobile number" type="tel" aria-label="Mobile number" autocomplete="tel">
-            <input name="email" placeholder="Email" type="email" aria-label="Email" autocomplete="email">
-            <button class="btn" type="submit">Put me on the list ⚡</button>
-            <span class="afine">Reply STOP anytime. Preview form: nothing is sent yet.</span>
-          </div>
-          <div class="done" role="status"><h3>You're in (almost).</h3><p>Preview only: this sign-up isn't connected yet, so nothing was sent.</p></div>
-        </form>
+        <iframe src="https://api.leadconnectorhq.com/widget/form/1Niy4ehFThAPJxcGICol" style="width:100%;height:560px;border:none;border-radius:16px;background:#fff" id="inline-1Niy4ehFThAPJxcGICol" data-layout="{'id':'INLINE'}" data-trigger-type="alwaysShow" data-trigger-value="" data-activation-type="alwaysActivated" data-activation-value="" data-deactivation-type="neverDeactivate" data-deactivation-value="" data-form-name="Bruce Alert Sign-up" data-height="560" data-layout-iframe-id="inline-1Niy4ehFThAPJxcGICol" data-form-id="1Niy4ehFThAPJxcGICol" title="Bruce Alert Sign-up" loading="lazy"></iframe>
+        <script src="https://link.msgsndr.com/js/form_embed.js" defer></script>
       </div>
     </div>
   </div>
@@ -724,8 +717,28 @@ var SHEET_CSV = {shows:'', songs:''};
   function rock(){me.classList.toggle('rock');me.querySelector('.hint').textContent=me.classList.contains('rock')?'ROCK MODE: ON 🤘':'TAP FOR ROCK MODE 🤘'}
   mp.onclick=rock;mp.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();rock()}};
 
-  // ---- forms: preview only, nothing is sent (GoHighLevel embeds replace them later) ----
-  ['bookform','alertform'].forEach(function(id){var f=document.getElementById(id);if(f)f.addEventListener('submit',function(e){e.preventDefault();f.classList.add('sent')})});
+  // ---- booking form: sends to GoHighLevel workflow "Website Booking Inquiry" (sub-account Bruce Barker Band) ----
+  var BOOKING_HOOK='https://services.leadconnectorhq.com/hooks/HyQWrXS2neXpAI08m5xk/webhook-trigger/cGaGYH7SlFV4TNcnfvWR';
+  (function(){
+    var f=document.getElementById('bookform'); if(!f) return;
+    var msg=document.getElementById('bookmsg'), btn=f.querySelector('button[type=submit]'), busy=false;
+    f.addEventListener('submit',function(e){
+      e.preventDefault(); if(busy) return;
+      var v=function(n){var el=f.elements[n];return el?String(el.value||'').trim():''};
+      if(v('company_website')){f.classList.add('sent');return;}
+      var name=v('name'), email=v('email');
+      if(!name||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){msg.textContent='Please add your name and a working email so Bruce can reply.';msg.style.color='#c2185b';(name?f.elements.email:f.elements.name).focus();return;}
+      var parts=name.split(/\s+/), occ=(f.querySelector('input[name=occasion]:checked')||{}).value||'', yr=v('class_year');
+      var data={first_name:parts.shift(),last_name:parts.join(' '),email:email,phone:v('mobile'),event_date:v('event_date'),
+        event_type:occ+(yr?' (class of '+yr+')':''),city:v('city'),venue:v('venue'),guests:v('guests'),message:v('message'),
+        source:location.href};
+      busy=true; btn.disabled=true; btn.textContent='Sending…';
+      fetch(BOOKING_HOOK,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
+        .then(function(r){if(!r.ok) throw new Error(r.status); f.classList.add('sent'); try{if(window.bbbTrack)bbbTrack('booking-inquiry')}catch(_){}})
+        .catch(function(){msg.textContent="That didn't go through. Please check your connection and tap Send again.";msg.style.color='#c2185b';})
+        .then(function(){busy=false;btn.disabled=false;btn.textContent='Send it to Bruce →';});
+    });
+  })();
 
   // ---- reveal on scroll ----
   var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');if(e.target.id==='fund')e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.1}):null;
