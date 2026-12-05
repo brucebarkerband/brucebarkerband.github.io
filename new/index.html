@@ -591,7 +591,7 @@ footer .big{font-family:"Permanent Marker";color:var(--lime);font-size:26px}
    then paste each link here. Column names must match the JSON fields:
    shows: date (YYYY-MM-DD), display_date, time, venue, city, state, ticket_url, note
    songs: title, artist, decade, year, tag  (tag = On video / Bruce's pick / In the set, or blank) */
-var SHEET_CSV = {shows:'', songs:''};
+var SHEET_CSV = {shows:'https://docs.google.com/spreadsheets/d/1IrCRKeb9B1i81758x5PugSJYPz3HhOmlWV2YQNtw0yk/gviz/tq?tqx=out:csv&sheet=Shows', songs:'https://docs.google.com/spreadsheets/d/1IrCRKeb9B1i81758x5PugSJYPz3HhOmlWV2YQNtw0yk/gviz/tq?tqx=out:csv&sheet=Songs'};
 
 (function(){
   if(/[?&]clean=1/.test(location.search))document.body.classList.add('clean');
@@ -617,12 +617,16 @@ var SHEET_CSV = {shows:'', songs:''};
   }
   function load(kind){
     var url=SHEET_CSV[kind];
-    if(url)return fetch(url,{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error(kind+' sheet '+r.status);return r.text()}).then(parseCSV);
-    return fetch('data/'+kind+'.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(kind+'.json '+r.status);return r.json()});
+    var json=function(){return fetch('data/'+kind+'.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(kind+'.json '+r.status);return r.json()})};
+    if(url)return fetch(url,{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error(kind+' sheet '+r.status);return r.text()}).then(parseCSV)
+      .then(function(rows){if(!rows.length)throw new Error('empty sheet');return rows}).catch(function(){return json()});
+    return json();
   }
 
   // ---- shows ----
-  function parseDate(s){var m=/^(\d{4})-(\d{2})-(\d{2})/.exec(String(s||'').trim());return m?new Date(+m[1],+m[2]-1,+m[3]):null}
+  function parseDate(s){s=String(s||'').trim();var m=/^(\d{4})-(\d{1,2})-(\d{1,2})/.exec(s);if(m)return new Date(+m[1],+m[2]-1,+m[3]);
+    m=/^(\d{1,2})\/(\d{1,2})\/(\d{2,4})$/.exec(s);if(m){var y=+m[3];if(y<100)y+=2000;return new Date(y,+m[1]-1,+m[2])}
+    if(/^\d{5}$/.test(s)){var b=new Date(1899,11,30);b.setDate(b.getDate()+(+s));return b}return null}
   function tixBtn(s,big){
     return okUrl(s.ticket_url)
       ? '<a class="btn gold" href="'+esc(s.ticket_url.trim())+'" target="_blank" rel="noopener">Get tickets</a>'
