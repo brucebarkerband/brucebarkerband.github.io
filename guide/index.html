@@ -44,6 +44,8 @@ table{width:100%;border-collapse:collapse;margin-top:14px;font-size:15px}
 th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
 th{color:var(--cyan);font-weight:700;white-space:nowrap}
 td:first-child{white-space:nowrap}
+#logins td a{word-break:break-word}
+@media(max-width:560px){#logins table,#logins tbody,#logins tr,#logins td{display:block;width:100%}#logins tr:first-child{display:none}#logins td:first-child{border-bottom:0;padding-bottom:2px;white-space:normal}#logins td:last-child{padding-top:2px;padding-bottom:14px}}
 a{color:var(--cyan)}
 .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px;font-weight:700;font-size:15px}
 .flow span{background:#1d1250;border:1px solid var(--line);border-radius:999px;padding:6px 12px}
