@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>How Your Website Works · Bruce Barker Band</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Graduate&family=Permanent+Marker&family=DM+Sans:opsz,wght@9..40,400;9..40,700;9..40,800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0b0720;--night:#120a36;--line:#33246e;--pink:#ff3fa4;--cyan:#3ff3ff;--lime:#a6ff4d;--gold:#ffd54a;--paper:#f6f1ff;--mute:#c9bfe8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:radial-gradient(110% 40% at 50% 0%,#2a1468,transparent 70%),var(--ink);color:var(--paper);font:17px/1.6 "DM Sans",system-ui,sans-serif;padding:0 16px}
+.wrap{max-width:760px;margin:0 auto;padding:28px 0 64px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.mark{font-family:"Permanent Marker",cursive;color:var(--lime);font-size:20px;text-decoration:none;min-height:44px;display:flex;align-items:center}
+.top a.back{color:var(--cyan);font-weight:700;text-decoration:none;min-height:44px;display:flex;align-items:center}
+.k{font-family:"Graduate",serif;color:var(--cyan);letter-spacing:.12em;font-size:14px;margin-top:26px}
+h1{font-family:"Graduate",serif;font-weight:400;font-size:clamp(34px,8.5vw,54px);line-height:1.05;margin:6px 0 10px}
+.lead{font-size:19px;color:var(--mute)}
+.lead b{color:#fff}
+.big3{display:grid;gap:12px;margin:26px 0 8px}
+@media(min-width:640px){.big3{grid-template-columns:1fr 1fr 1fr}}
+.big3 a{display:block;background:var(--night);border:1px solid var(--line);border-radius:18px;padding:16px 18px;text-decoration:none;color:var(--paper)}
+.big3 a b{display:block;font-family:"Graduate",serif;font-weight:400;font-size:19px;color:var(--pink);margin-bottom:4px}
+.big3 a span{color:var(--mute);font-size:15px}
+section{background:var(--night);border:1px solid var(--line);border-radius:22px;padding:22px 20px;margin-top:22px}
+h2{font-family:"Graduate",serif;font-weight:400;font-size:clamp(23px,5.5vw,28px);line-height:1.15;color:#fff}
+h2 em{font-style:normal;color:var(--pink)}
+.what{color:var(--mute);margin-top:6px}
+ol{margin:14px 0 0 0;padding:0;list-style:none;counter-reset:s}
+ol li{counter-increment:s;position:relative;padding-left:44px;margin:12px 0;min-height:32px}
+ol li::before{content:counter(s);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:10px;border:1px solid var(--pink);color:var(--pink);display:flex;align-items:center;justify-content:center;font-weight:800}
+ul{margin:10px 0 0 22px} ul li{margin:6px 0}
+.tip{margin-top:14px;border-left:3px solid var(--lime);padding:6px 0 6px 14px;color:var(--paper)}
+.tip b{color:var(--lime)}
+.warn{margin-top:14px;border-left:3px solid var(--gold);padding:6px 0 6px 14px}
+.warn b{color:var(--gold)}
+code{font-family:ui-monospace,Menlo,monospace;background:#1d1250;border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:15px;color:var(--lime)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 18px;border-radius:14px;background:var(--pink);color:#22041a;font-weight:800;text-decoration:none;margin-top:14px}
+.btn.alt{background:transparent;border:2px solid var(--line);color:var(--paper);margin-left:8px}
+table{width:100%;border-collapse:collapse;margin-top:14px;font-size:15px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--cyan);font-weight:700;white-space:nowrap}
+td:first-child{white-space:nowrap}
+a{color:var(--cyan)}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px;font-weight:700;font-size:15px}
+.flow span{background:#1d1250;border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+.flow i{font-style:normal;color:var(--pink)}
+footer{margin-top:44px;color:var(--mute);font-size:15px;text-align:center}
+</style>
+</head>
+<body>
+<main class="wrap">
+<div class="top"><a class="mark" href="/new/">The Bruce Barker Band</a><a class="back" href="/new/">&larr; Back to the site</a></div>
+
+<p class="k">FOR BRUCE &amp; NATALIE</p>
+<h1>How your website works</h1>
+<p class="lead"><b>Short version: the website mostly runs itself.</b> Fans sign up, planners send booking requests, and you get an email each time. The only thing you ever touch is one Google Sheet, to add show dates and songs.</p>
+
+<div class="big3">
+  <a href="#shows"><b>Add a show</b><span>Type one row in the Sheet</span></a>
+  <a href="#announce"><b>Tell your fans</b><span>Type YES and the emails go out</span></a>
+  <a href="#bookings"><b>Answer a booking</b><span>It lands in your inbox</span></a>
+</div>
+
+<section id="shows">
+  <h2>1. Add or change a <em>show date</em></h2>
+  <p class="what">Every show on the website comes from one Google Sheet. Change the Sheet and the website updates itself in a minute or two.</p>
+  <ol>
+    <li>Open the Sheet: <b>Bruce Barker Band - Shows and Songs (website)</b>. It's in your Google Drive under "Shared with me." It's also linked below.</li>
+    <li>Go to the <b>Shows</b> tab and fill in a new row:
+      <table>
+        <tr><th>Column</th><th>What to type</th></tr>
+        <tr><td>date</td><td>Year-month-day, like <code>2027-03-14</code>. This is how the site sorts shows and hides old ones.</td></tr>
+        <tr><td>display_date</td><td>How it reads on the site, like <code>Sat, Mar 14</code></td></tr>
+        <tr><td>time</td><td>Like <code>8 PM</code></td></tr>
+        <tr><td>venue, city, state</td><td>Where it is</td></tr>
+        <tr><td>ticket_url</td><td>The full ticket link starting with <code>https://</code>. Leave it blank if there are no tickets.</td></tr>
+        <tr><td>note</td><td>One short line about the night (optional)</td></tr>
+      </table>
+    </li>
+    <li>That's it. Past shows disappear from the site on their own.</li>
+  </ol>
+  <a class="btn" href="https://docs.google.com/spreadsheets/d/1IrCRKeb9B1i81758x5PugSJYPz3HhOmlWV2YQNtw0yk/edit" target="_blank" rel="noopener">Open the Sheet</a>
+  <p class="warn"><b>Please don't</b> rename the tabs or change the headings in row 1. The website reads those exact names.</p>
+</section>
+
+<section id="announce">
+  <h2>2. Email your fans about a <em>new show</em></h2>
+  <p class="what">Everyone who signed up for a "Bruce Alert" on the website gets one email about the show, with the date, place and ticket link.</p>
+  <ol>
+    <li>In the same row of the Shows tab, type <code>YES</code> in the <b>announce</b> column.</li>
+    <li>The system checks twice a day, at <b>10 AM and 4 PM</b>, and sends the email to everyone on the list.</li>
+    <li>When it's sent, the <b>announced</b> column fills in by itself (for example "Sent Dec 6, 2026 to 48 people"). Leave that column alone.</li>
+  </ol>
+  <p class="tip"><b>Tip:</b> fill in the time and ticket link <i>before</i> you type YES, because the email uses whatever is in the row at that moment.</p>
+  <p class="warn"><b>One email per show.</b> Once "announced" is filled in, that show won't be sent again. To announce a different show, type YES on its row.</p>
+</section>
+
+<section id="bookings">
+  <h2>3. When someone wants to <em>book the band</em></h2>
+  <p class="what">The "Tell Bruce about your night" form on the website does three things at once:</p>
+  <ul>
+    <li><b>You get an email right away</b> with everything they typed: date, type of party, city, venue, guest count and their contact info.</li>
+    <li><b>They get a friendly automatic reply</b> so they know it went through.</li>
+    <li><b>A card appears on your Bookings board</b> in GoHighLevel, so no request ever gets lost.</li>
+  </ul>
+  <div class="flow"><span>New</span><i>&rarr;</i><span>Talking</span><i>&rarr;</i><span>Booked</span></div>
+  <p class="what" style="margin-top:10px">Drag the card along as the conversation moves. Or just reply by email or call them. The board is there if you want it.</p>
+  <p class="warn"><b>Right now, during the preview,</b> booking emails and fan replies go to Jimmy so he can test everything. They switch to your Gmail the day the new site goes live.</p>
+</section>
+
+<section id="fans">
+  <h2>4. Fans who sign up for a <em>Bruce Alert</em></h2>
+  <ul>
+    <li>They type their name and email (a mobile number is optional) on the website.</li>
+    <li>They get a welcome email right away and go onto your Bruce Alert list.</li>
+    <li>If a fan replies to any band email, the reply lands in <b>GoHighLevel &rarr; Conversations</b> and gets forwarded to your email.</li>
+    <li>Every email has an unsubscribe link, and anyone who unsubscribes is skipped automatically.</li>
+  </ul>
+</section>
+
+<section id="logins">
+  <h2>5. Your <em>logins</em></h2>
+  <p class="what">You'll get an email from each of these asking you to set a password. Use your Gmail, bbbbpianoman@gmail.com.</p>
+  <table>
+    <tr><th>Tool</th><th>What it's for</th></tr>
+    <tr><td><b>Google Sheet</b></td><td>Show dates and songs. Your normal Google login, nothing new.</td></tr>
+    <tr><td><b>GoHighLevel</b><br><a href="https://app.gohighlevel.com" target="_blank" rel="noopener">app.gohighlevel.com</a></td><td>Your fan list (Contacts), booking cards (Opportunities &rarr; Bookings), and fan replies (Conversations). There's also a free phone app called <b>LeadConnector</b>.</td></tr>
+    <tr><td><b>GoatCounter</b><br><a href="https://brucebarkerband.goatcounter.com" target="_blank" rel="noopener">brucebarkerband.goatcounter.com</a></td><td>How many people visited the website and which buttons they tapped. View only.</td></tr>
+  </table>
+  <p class="tip"><b>No email?</b> Check your spam folder, or go to the login page and tap "Forgot password" with your Gmail address.</p>
+</section>
+
+<section id="songs">
+  <h2>6. The <em>song list</em></h2>
+  <ol>
+    <li>Open the Sheet and go to the <b>Songs</b> tab. One row per song: title, artist, decade, year.</li>
+    <li>Add a row to add a song. Delete a row to remove one.</li>
+    <li>In the <b>tag</b> column, type <code>On video</code> or <code>Bruce's pick</code> to put a song in the scrolling list across the top of the site.</li>
+  </ol>
+</section>
+
+<section id="help">
+  <h2>Stuck, or want something <em>changed?</em></h2>
+  <p class="what">Text Jimmy. New photos, new videos, a new page, wording changes, a different look: anything on the website itself, he handles.</p>
+  <p class="tip"><b>You can't break it.</b> The worst thing that can happen in the Sheet is a typo on the site, and you can fix that by fixing the Sheet.</p>
+</section>
+
+<footer>Bruce Barker Band · this page is just for you two and isn't linked anywhere public.</footer>
+</main>
+</body>
+</html>
